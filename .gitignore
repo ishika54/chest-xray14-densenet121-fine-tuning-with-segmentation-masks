@@ -1,0 +1,20 @@
+# Python / PyTorch / OS
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+
+# Generated project artifacts (never commit)
+data/
+checkpoints/
+outputs/
+mlruns/
+*.log
+*.pt
+*.pth
+*.dat
+*.npz
+EOF

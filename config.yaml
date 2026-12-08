@@ -1,0 +1,44 @@
+# ChestX-ray14 Generalization Configuration
+paths:
+  data_root: "data/raw/chestxray14"
+  processed_dir: "data/processed"
+  masks_dir: "data/masks"
+  checkpoints_dir: "checkpoints"
+  outputs_dir: "outputs"
+  mlruns_dir: "mlruns"
+
+data:
+  image_size: 224
+  val_ratio: 0.15
+  negative_patient_keep_ratio: 0.50
+  max_pos_weight: 10.0
+  download_batches: [1] # Used only if data is absent and user opts to download
+
+hardware:
+  device: "auto" # "auto", "cuda", or "cpu"
+  batch_size: "auto" # "auto" scales by GPU VRAM, or set an int (e.g. 32)
+  seg_batch_size: "auto" # "auto" scales by GPU VRAM, or set an int (e.g. 16)
+  num_workers: 2 # Automatically clamped to 0 on Windows if needed
+  amp: true # Automatic Mixed Precision on CUDA
+
+training:
+  seed: 42
+  epochs: 8
+  lr: 0.0001
+  weight_decay: 0.0005
+  dropout_baseline: 0.30
+  dropout_anatomical: 0.45
+  early_stopping_patience: 2
+  cutout:
+    enabled: true
+    p: 0.4
+    num_holes: 2
+    min_size: 16
+    max_size: 36
+    drop_masks: false
+
+explainability:
+  max_diseases: 3
+  examples_per_outcome: 1 # TP, FP, FN per disease
+  occlusion_patch_size: 32
+  occlusion_stride: 16
