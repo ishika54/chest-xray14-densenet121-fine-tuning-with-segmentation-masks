@@ -58,7 +58,7 @@ flowchart LR
 - **Splits:** the official test list (25,596 images) is untouched. The train/val pool is split **by patient** 85/15 (seed 42): **73,499 train / 13,025 validation / 25,596 test**, with no patient shared between splits.
 - **Imbalance:** 58.7% of training images have no finding. Prevalence ranges from about 16% (Infiltration) to about 0.2% (Hernia), and many labels co-occur.
 
-![Class prevalence and label co-occurrence](results/01_label_stats.png)
+![Class prevalence and label co-occurrence](images/01_label_stats.png)
 
 ## What we did and why
 
