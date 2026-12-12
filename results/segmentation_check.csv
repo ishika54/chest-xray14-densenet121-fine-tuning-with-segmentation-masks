@@ -1,0 +1,9 @@
+finding,inside_roi,dice,iou
+Atelectasis,0.866,,
+Cardiomegaly,0.828,0.796,0.671
+Effusion,0.52,,
+Infiltration,0.893,,
+Mass,0.917,,
+Nodule,0.974,,
+Pneumonia,0.888,,
+Pneumothorax,0.679,,

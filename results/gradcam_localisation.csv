@@ -1,0 +1,1969 @@
+model,finding,energy_in_box,pointing_hit
+DenseNet-121,Atelectasis,0.016302276,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0005306555,0.0
+DenseNet-121,Atelectasis,0.11599023,0.0
+Mask-guided DenseNet-121,Atelectasis,0.023163987,0.0
+DenseNet-121,Atelectasis,0.03711768,0.0
+Mask-guided DenseNet-121,Atelectasis,0.013736252,0.0
+DenseNet-121,Atelectasis,0.025156213,0.0
+Mask-guided DenseNet-121,Atelectasis,0.014681132,0.0
+DenseNet-121,Atelectasis,0.08357171,0.0
+Mask-guided DenseNet-121,Atelectasis,0.06643059,0.0
+DenseNet-121,Atelectasis,0.016413817,0.0
+Mask-guided DenseNet-121,Atelectasis,0.009445563,0.0
+DenseNet-121,Atelectasis,0.015044269,0.0
+Mask-guided DenseNet-121,Atelectasis,0.017520355,1.0
+DenseNet-121,Atelectasis,0.122894645,0.0
+Mask-guided DenseNet-121,Atelectasis,0.14043342,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.02814171,0.0
+Mask-guided DenseNet-121,Atelectasis,0.03164304,0.0
+DenseNet-121,Atelectasis,0.22473659,0.0
+Mask-guided DenseNet-121,Atelectasis,0.04516311,0.0
+DenseNet-121,Atelectasis,0.19146144,0.0
+Mask-guided DenseNet-121,Atelectasis,0.18814258,0.0
+DenseNet-121,Atelectasis,0.13821559,0.0
+Mask-guided DenseNet-121,Atelectasis,0.13169625,0.0
+DenseNet-121,Atelectasis,0.15274793,1.0
+Mask-guided DenseNet-121,Atelectasis,0.1562818,0.0
+DenseNet-121,Atelectasis,0.0124121355,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.07754207,0.0
+Mask-guided DenseNet-121,Atelectasis,0.07649894,0.0
+DenseNet-121,Atelectasis,0.097049996,0.0
+Mask-guided DenseNet-121,Atelectasis,0.050543275,0.0
+DenseNet-121,Atelectasis,0.18046503,0.0
+Mask-guided DenseNet-121,Atelectasis,0.15046796,0.0
+DenseNet-121,Atelectasis,0.11683232,0.0
+Mask-guided DenseNet-121,Atelectasis,0.17442615,1.0
+DenseNet-121,Atelectasis,0.034372043,0.0
+Mask-guided DenseNet-121,Atelectasis,0.02884284,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.0002286402,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0037366853,0.0
+DenseNet-121,Atelectasis,0.37618273,1.0
+Mask-guided DenseNet-121,Atelectasis,0.26313642,1.0
+DenseNet-121,Atelectasis,0.20160836,1.0
+Mask-guided DenseNet-121,Atelectasis,0.2050068,1.0
+DenseNet-121,Atelectasis,0.062292304,0.0
+Mask-guided DenseNet-121,Atelectasis,0.04209772,0.0
+DenseNet-121,Atelectasis,0.006235979,0.0
+Mask-guided DenseNet-121,Atelectasis,0.015932316,0.0
+DenseNet-121,Atelectasis,0.17751597,1.0
+Mask-guided DenseNet-121,Atelectasis,0.17172697,1.0
+DenseNet-121,Atelectasis,0.07366953,0.0
+Mask-guided DenseNet-121,Atelectasis,0.065825544,0.0
+DenseNet-121,Atelectasis,0.10844119,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.17680322,1.0
+Mask-guided DenseNet-121,Atelectasis,0.17627841,1.0
+DenseNet-121,Atelectasis,0.32094005,1.0
+Mask-guided DenseNet-121,Atelectasis,0.19457404,0.0
+DenseNet-121,Atelectasis,0.12578154,0.0
+Mask-guided DenseNet-121,Atelectasis,0.13166367,0.0
+DenseNet-121,Atelectasis,0.21416265,1.0
+Mask-guided DenseNet-121,Atelectasis,0.13898483,0.0
+DenseNet-121,Atelectasis,0.124442905,0.0
+Mask-guided DenseNet-121,Atelectasis,0.13573824,1.0
+DenseNet-121,Atelectasis,0.25564796,1.0
+Mask-guided DenseNet-121,Atelectasis,0.16386163,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.13583875,0.0
+Mask-guided DenseNet-121,Atelectasis,0.13150215,1.0
+DenseNet-121,Atelectasis,0.13039078,0.0
+Mask-guided DenseNet-121,Atelectasis,0.1463707,1.0
+DenseNet-121,Atelectasis,0.017956698,0.0
+Mask-guided DenseNet-121,Atelectasis,0.020871926,0.0
+DenseNet-121,Atelectasis,0.18230973,1.0
+Mask-guided DenseNet-121,Atelectasis,0.16576639,1.0
+DenseNet-121,Atelectasis,0.34089437,1.0
+Mask-guided DenseNet-121,Atelectasis,0.34751967,1.0
+DenseNet-121,Atelectasis,0.053129707,0.0
+Mask-guided DenseNet-121,Atelectasis,0.07714833,0.0
+DenseNet-121,Atelectasis,0.0002646794,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.06763755,1.0
+Mask-guided DenseNet-121,Atelectasis,0.07114804,1.0
+DenseNet-121,Atelectasis,0.089080736,0.0
+Mask-guided DenseNet-121,Atelectasis,0.121874854,1.0
+DenseNet-121,Atelectasis,0.29687753,1.0
+Mask-guided DenseNet-121,Atelectasis,0.27953872,1.0
+DenseNet-121,Atelectasis,0.11139001,0.0
+Mask-guided DenseNet-121,Atelectasis,0.116882876,0.0
+DenseNet-121,Atelectasis,0.18067701,1.0
+Mask-guided DenseNet-121,Atelectasis,0.15855813,0.0
+DenseNet-121,Atelectasis,0.23373261,1.0
+Mask-guided DenseNet-121,Atelectasis,0.26612368,1.0
+DenseNet-121,Atelectasis,0.14272282,0.0
+Mask-guided DenseNet-121,Atelectasis,0.11891956,0.0
+DenseNet-121,Atelectasis,0.13929586,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0646214,0.0
+DenseNet-121,Atelectasis,0.2944035,0.0
+Mask-guided DenseNet-121,Atelectasis,0.23607801,0.0
+DenseNet-121,Atelectasis,0.30432478,0.0
+Mask-guided DenseNet-121,Atelectasis,0.23527017,0.0
+DenseNet-121,Atelectasis,0.038708538,0.0
+Mask-guided DenseNet-121,Atelectasis,0.04076962,0.0
+DenseNet-121,Atelectasis,0.30542484,1.0
+Mask-guided DenseNet-121,Atelectasis,0.29055598,1.0
+DenseNet-121,Atelectasis,0.13707347,0.0
+Mask-guided DenseNet-121,Atelectasis,0.14380978,1.0
+DenseNet-121,Atelectasis,0.3741227,1.0
+Mask-guided DenseNet-121,Atelectasis,0.3641087,1.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.037037764,0.0
+DenseNet-121,Atelectasis,0.04186756,0.0
+Mask-guided DenseNet-121,Atelectasis,0.03566606,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0052783596,0.0
+DenseNet-121,Atelectasis,0.14320908,0.0
+Mask-guided DenseNet-121,Atelectasis,0.16950718,0.0
+DenseNet-121,Atelectasis,0.30367386,0.0
+Mask-guided DenseNet-121,Atelectasis,0.30450863,1.0
+DenseNet-121,Atelectasis,0.04539398,0.0
+Mask-guided DenseNet-121,Atelectasis,0.050584357,0.0
+DenseNet-121,Atelectasis,0.0906477,0.0
+Mask-guided DenseNet-121,Atelectasis,0.07761994,0.0
+DenseNet-121,Atelectasis,0.004845391,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0056636473,0.0
+DenseNet-121,Atelectasis,0.49040675,1.0
+Mask-guided DenseNet-121,Atelectasis,0.41189396,1.0
+DenseNet-121,Atelectasis,0.08022086,0.0
+Mask-guided DenseNet-121,Atelectasis,0.06734521,0.0
+DenseNet-121,Atelectasis,0.019490644,0.0
+Mask-guided DenseNet-121,Atelectasis,0.01937369,0.0
+DenseNet-121,Atelectasis,0.057055242,0.0
+Mask-guided DenseNet-121,Atelectasis,0.06494639,0.0
+DenseNet-121,Atelectasis,0.19524638,0.0
+Mask-guided DenseNet-121,Atelectasis,0.1547946,0.0
+DenseNet-121,Atelectasis,0.04476578,0.0
+Mask-guided DenseNet-121,Atelectasis,0.051512208,1.0
+DenseNet-121,Atelectasis,0.053110715,0.0
+Mask-guided DenseNet-121,Atelectasis,0.056834042,0.0
+DenseNet-121,Atelectasis,0.21799299,1.0
+Mask-guided DenseNet-121,Atelectasis,0.18813716,1.0
+DenseNet-121,Atelectasis,0.051475104,0.0
+Mask-guided DenseNet-121,Atelectasis,0.051602766,0.0
+DenseNet-121,Atelectasis,0.02176368,0.0
+Mask-guided DenseNet-121,Atelectasis,0.023872295,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.15882632,0.0
+DenseNet-121,Atelectasis,0.1331327,1.0
+Mask-guided DenseNet-121,Atelectasis,0.13360079,1.0
+DenseNet-121,Atelectasis,0.30073327,0.0
+Mask-guided DenseNet-121,Atelectasis,0.25203562,1.0
+DenseNet-121,Atelectasis,0.04917738,1.0
+Mask-guided DenseNet-121,Atelectasis,0.04557349,1.0
+DenseNet-121,Atelectasis,0.026798222,0.0
+Mask-guided DenseNet-121,Atelectasis,0.041702043,0.0
+DenseNet-121,Atelectasis,0.27339703,1.0
+Mask-guided DenseNet-121,Atelectasis,0.033557877,0.0
+DenseNet-121,Atelectasis,0.032602016,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0023512652,0.0
+DenseNet-121,Atelectasis,0.0818886,0.0
+Mask-guided DenseNet-121,Atelectasis,0.12696433,0.0
+DenseNet-121,Atelectasis,0.015020461,0.0
+Mask-guided DenseNet-121,Atelectasis,0.022896167,0.0
+DenseNet-121,Atelectasis,0.019383805,0.0
+Mask-guided DenseNet-121,Atelectasis,0.030818855,0.0
+DenseNet-121,Atelectasis,0.0694896,0.0
+Mask-guided DenseNet-121,Atelectasis,0.069493346,0.0
+DenseNet-121,Atelectasis,0.014063838,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0025463381,0.0
+DenseNet-121,Atelectasis,0.061356388,0.0
+Mask-guided DenseNet-121,Atelectasis,0.06690401,0.0
+DenseNet-121,Atelectasis,0.00042168927,0.0
+Mask-guided DenseNet-121,Atelectasis,0.03361439,0.0
+DenseNet-121,Atelectasis,0.20112456,1.0
+Mask-guided DenseNet-121,Atelectasis,0.10981711,0.0
+DenseNet-121,Atelectasis,0.0818058,0.0
+Mask-guided DenseNet-121,Atelectasis,0.06341701,0.0
+DenseNet-121,Atelectasis,0.014661604,0.0
+Mask-guided DenseNet-121,Atelectasis,0.005953371,0.0
+DenseNet-121,Atelectasis,0.16107786,0.0
+Mask-guided DenseNet-121,Atelectasis,0.15954885,0.0
+DenseNet-121,Atelectasis,0.18201832,1.0
+Mask-guided DenseNet-121,Atelectasis,0.14722602,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.037902296,0.0
+DenseNet-121,Atelectasis,0.057262048,0.0
+Mask-guided DenseNet-121,Atelectasis,0.05970154,0.0
+DenseNet-121,Atelectasis,0.16064619,1.0
+Mask-guided DenseNet-121,Atelectasis,0.15533537,1.0
+DenseNet-121,Atelectasis,0.08840214,1.0
+Mask-guided DenseNet-121,Atelectasis,0.102784105,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.031904817,0.0
+DenseNet-121,Atelectasis,0.048717607,0.0
+Mask-guided DenseNet-121,Atelectasis,0.03483235,0.0
+DenseNet-121,Atelectasis,0.018075868,0.0
+Mask-guided DenseNet-121,Atelectasis,0.00013225705,0.0
+DenseNet-121,Atelectasis,0.022405988,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.047189385,0.0
+Mask-guided DenseNet-121,Atelectasis,0.05439477,0.0
+DenseNet-121,Atelectasis,0.16344215,0.0
+Mask-guided DenseNet-121,Atelectasis,0.17137478,1.0
+DenseNet-121,Atelectasis,0.028008353,0.0
+Mask-guided DenseNet-121,Atelectasis,0.024044354,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0026512723,0.0
+DenseNet-121,Atelectasis,0.050155327,0.0
+Mask-guided DenseNet-121,Atelectasis,0.054443434,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.003653688,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.018091012,0.0
+DenseNet-121,Atelectasis,0.035918143,0.0
+Mask-guided DenseNet-121,Atelectasis,0.024436295,0.0
+DenseNet-121,Atelectasis,0.08744113,0.0
+Mask-guided DenseNet-121,Atelectasis,0.06331169,0.0
+DenseNet-121,Atelectasis,0.16017208,0.0
+Mask-guided DenseNet-121,Atelectasis,0.17399053,0.0
+DenseNet-121,Atelectasis,0.028527897,0.0
+Mask-guided DenseNet-121,Atelectasis,0.021618403,0.0
+DenseNet-121,Atelectasis,0.05821905,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.00013183664,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.09531894,1.0
+Mask-guided DenseNet-121,Atelectasis,0.07147009,1.0
+DenseNet-121,Atelectasis,0.042916268,0.0
+Mask-guided DenseNet-121,Atelectasis,0.010873185,0.0
+DenseNet-121,Atelectasis,0.069462836,0.0
+Mask-guided DenseNet-121,Atelectasis,0.052667297,1.0
+DenseNet-121,Atelectasis,0.03745595,0.0
+Mask-guided DenseNet-121,Atelectasis,0.03424191,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,8.6380984e-05,0.0
+DenseNet-121,Atelectasis,0.04454478,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0019331928,0.0
+DenseNet-121,Atelectasis,0.038587715,0.0
+Mask-guided DenseNet-121,Atelectasis,0.06971361,0.0
+DenseNet-121,Atelectasis,0.02289632,0.0
+Mask-guided DenseNet-121,Atelectasis,0.033064667,0.0
+DenseNet-121,Atelectasis,0.055110116,0.0
+Mask-guided DenseNet-121,Atelectasis,0.047518834,0.0
+DenseNet-121,Atelectasis,0.041356727,0.0
+Mask-guided DenseNet-121,Atelectasis,0.057073504,0.0
+DenseNet-121,Atelectasis,0.1338538,0.0
+Mask-guided DenseNet-121,Atelectasis,0.08612779,0.0
+DenseNet-121,Atelectasis,0.059845764,1.0
+Mask-guided DenseNet-121,Atelectasis,0.05458768,0.0
+DenseNet-121,Atelectasis,0.070895486,0.0
+Mask-guided DenseNet-121,Atelectasis,0.066771455,0.0
+DenseNet-121,Atelectasis,0.034145143,0.0
+Mask-guided DenseNet-121,Atelectasis,0.023286965,0.0
+DenseNet-121,Atelectasis,0.077877946,0.0
+Mask-guided DenseNet-121,Atelectasis,0.07232945,0.0
+DenseNet-121,Atelectasis,0.04760561,0.0
+Mask-guided DenseNet-121,Atelectasis,0.052843623,0.0
+DenseNet-121,Atelectasis,0.022283541,0.0
+Mask-guided DenseNet-121,Atelectasis,0.004183449,0.0
+DenseNet-121,Atelectasis,0.064858966,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0637187,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.059875637,0.0
+Mask-guided DenseNet-121,Atelectasis,0.055747323,0.0
+DenseNet-121,Atelectasis,0.012597057,0.0
+Mask-guided DenseNet-121,Atelectasis,0.011733485,0.0
+DenseNet-121,Atelectasis,0.06258928,0.0
+Mask-guided DenseNet-121,Atelectasis,0.06509051,1.0
+DenseNet-121,Atelectasis,0.010762326,0.0
+Mask-guided DenseNet-121,Atelectasis,0.006518169,0.0
+DenseNet-121,Atelectasis,0.076661505,0.0
+Mask-guided DenseNet-121,Atelectasis,0.08653809,0.0
+DenseNet-121,Atelectasis,0.035259932,0.0
+Mask-guided DenseNet-121,Atelectasis,0.05377567,1.0
+DenseNet-121,Atelectasis,0.08388123,0.0
+Mask-guided DenseNet-121,Atelectasis,0.06693086,0.0
+DenseNet-121,Atelectasis,0.058537994,0.0
+Mask-guided DenseNet-121,Atelectasis,0.049378693,0.0
+DenseNet-121,Atelectasis,0.02841672,0.0
+Mask-guided DenseNet-121,Atelectasis,0.03003063,0.0
+DenseNet-121,Atelectasis,0.02774353,0.0
+Mask-guided DenseNet-121,Atelectasis,0.021201639,0.0
+DenseNet-121,Atelectasis,0.071287386,0.0
+Mask-guided DenseNet-121,Atelectasis,0.068749025,0.0
+DenseNet-121,Atelectasis,0.14240421,0.0
+Mask-guided DenseNet-121,Atelectasis,0.14103271,0.0
+DenseNet-121,Atelectasis,0.037411135,0.0
+Mask-guided DenseNet-121,Atelectasis,0.02906497,0.0
+DenseNet-121,Atelectasis,0.003473931,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0045710765,0.0
+DenseNet-121,Atelectasis,0.062068623,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0073716524,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.04998845,0.0
+Mask-guided DenseNet-121,Atelectasis,0.03185931,0.0
+DenseNet-121,Atelectasis,0.012188327,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0,0.0
+DenseNet-121,Atelectasis,0.06805244,0.0
+Mask-guided DenseNet-121,Atelectasis,0.05484135,0.0
+DenseNet-121,Atelectasis,0.102269,1.0
+Mask-guided DenseNet-121,Atelectasis,0.10498155,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,3.0891997e-06,0.0
+DenseNet-121,Atelectasis,0.06932213,1.0
+Mask-guided DenseNet-121,Atelectasis,0.06714393,1.0
+DenseNet-121,Atelectasis,0.023135712,0.0
+Mask-guided DenseNet-121,Atelectasis,0.024086496,0.0
+DenseNet-121,Atelectasis,0.026712012,0.0
+Mask-guided DenseNet-121,Atelectasis,0.006386328,0.0
+DenseNet-121,Atelectasis,0.15178461,1.0
+Mask-guided DenseNet-121,Atelectasis,0.019932581,0.0
+DenseNet-121,Cardiomegaly,0.5395177,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.5766666,1.0
+DenseNet-121,Cardiomegaly,0.0,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.5428188,1.0
+DenseNet-121,Cardiomegaly,0.5964124,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6686038,1.0
+DenseNet-121,Cardiomegaly,,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7137537,1.0
+DenseNet-121,Cardiomegaly,0.60376024,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.72298527,1.0
+DenseNet-121,Cardiomegaly,0.5061283,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.53045714,1.0
+DenseNet-121,Cardiomegaly,0.47267276,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.56173193,1.0
+DenseNet-121,Cardiomegaly,0.50413245,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.5966109,1.0
+DenseNet-121,Cardiomegaly,0.4260495,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.84452826,1.0
+DenseNet-121,Cardiomegaly,0.48072332,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.5376185,1.0
+DenseNet-121,Cardiomegaly,0.5503434,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6512129,1.0
+DenseNet-121,Cardiomegaly,0.00038146976,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.56054693,1.0
+DenseNet-121,Cardiomegaly,0.45637897,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.5021167,1.0
+DenseNet-121,Cardiomegaly,0.0,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.9858637,1.0
+DenseNet-121,Cardiomegaly,0.5830112,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6601237,1.0
+DenseNet-121,Cardiomegaly,0.5863764,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6825162,1.0
+DenseNet-121,Cardiomegaly,0.37174875,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.75371814,1.0
+DenseNet-121,Cardiomegaly,0.39749193,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.49860945,1.0
+DenseNet-121,Cardiomegaly,0.54097396,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.5261636,1.0
+DenseNet-121,Cardiomegaly,0.5039008,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6024448,1.0
+DenseNet-121,Cardiomegaly,0.5437025,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.74003047,1.0
+DenseNet-121,Cardiomegaly,0.53319407,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.59804,1.0
+DenseNet-121,Cardiomegaly,0.39721328,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.43837178,1.0
+DenseNet-121,Cardiomegaly,0.6275538,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.71415085,1.0
+DenseNet-121,Cardiomegaly,0.7131444,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7454887,1.0
+DenseNet-121,Cardiomegaly,0.7473569,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7598369,1.0
+DenseNet-121,Cardiomegaly,0.44651687,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.44809145,1.0
+DenseNet-121,Cardiomegaly,0.5827614,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.68845546,1.0
+DenseNet-121,Cardiomegaly,0.5625603,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6855084,1.0
+DenseNet-121,Cardiomegaly,0.37094513,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.47594815,1.0
+DenseNet-121,Cardiomegaly,0.33007812,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8901368,1.0
+DenseNet-121,Cardiomegaly,0.4942214,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6661815,1.0
+DenseNet-121,Cardiomegaly,0.39599124,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.53998524,1.0
+DenseNet-121,Cardiomegaly,0.4697567,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.49460647,1.0
+DenseNet-121,Cardiomegaly,0.49499345,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.4937197,1.0
+DenseNet-121,Cardiomegaly,0.5437636,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.58235604,1.0
+DenseNet-121,Cardiomegaly,0.4707418,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.59804255,1.0
+DenseNet-121,Cardiomegaly,0.6651284,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8749999,1.0
+DenseNet-121,Cardiomegaly,0.76060617,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.80626863,1.0
+DenseNet-121,Cardiomegaly,0.34072956,0.0
+Mask-guided DenseNet-121,Cardiomegaly,,0.0
+DenseNet-121,Cardiomegaly,0.5820996,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.68954873,1.0
+DenseNet-121,Cardiomegaly,,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.79316497,1.0
+DenseNet-121,Cardiomegaly,0.41581294,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.56173253,1.0
+DenseNet-121,Cardiomegaly,0.5111756,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6543571,1.0
+DenseNet-121,Cardiomegaly,0.7136001,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.70807445,1.0
+DenseNet-121,Cardiomegaly,0.58957607,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7007302,1.0
+DenseNet-121,Cardiomegaly,0.88263875,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.9357082,1.0
+DenseNet-121,Cardiomegaly,0.7123817,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7826656,1.0
+DenseNet-121,Cardiomegaly,,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6171875,1.0
+DenseNet-121,Cardiomegaly,0.51911396,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6363678,1.0
+DenseNet-121,Cardiomegaly,0.64167434,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.85502756,1.0
+DenseNet-121,Cardiomegaly,0.52426964,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6345904,1.0
+DenseNet-121,Cardiomegaly,0.52566963,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.54234576,1.0
+DenseNet-121,Cardiomegaly,0.52012193,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6950649,1.0
+DenseNet-121,Cardiomegaly,0.43642864,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.5384647,1.0
+DenseNet-121,Cardiomegaly,0.50400245,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.56105715,1.0
+DenseNet-121,Cardiomegaly,0.6386089,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.77325803,1.0
+DenseNet-121,Cardiomegaly,0.42527252,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.4428073,1.0
+DenseNet-121,Cardiomegaly,0.5555345,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6630512,1.0
+DenseNet-121,Cardiomegaly,0.79057413,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.76405513,1.0
+DenseNet-121,Cardiomegaly,0.5123605,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6299756,1.0
+DenseNet-121,Cardiomegaly,0.552274,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.57179266,1.0
+DenseNet-121,Cardiomegaly,0.58346194,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.765054,1.0
+DenseNet-121,Cardiomegaly,0.46759945,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.54846144,1.0
+DenseNet-121,Cardiomegaly,0.5821877,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6935036,1.0
+DenseNet-121,Cardiomegaly,0.651572,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8091462,1.0
+DenseNet-121,Cardiomegaly,0.62088144,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7054603,1.0
+DenseNet-121,Cardiomegaly,0.9248425,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.86447453,1.0
+DenseNet-121,Cardiomegaly,0.70165354,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7944906,1.0
+DenseNet-121,Cardiomegaly,0.5635353,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.65316635,1.0
+DenseNet-121,Cardiomegaly,0.74624085,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8045711,1.0
+DenseNet-121,Cardiomegaly,0.41651267,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6310195,1.0
+DenseNet-121,Cardiomegaly,0.54597396,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.62050337,1.0
+DenseNet-121,Cardiomegaly,0.6368865,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7356872,1.0
+DenseNet-121,Cardiomegaly,0.6692082,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7761158,1.0
+DenseNet-121,Cardiomegaly,0.8182227,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.89638203,1.0
+DenseNet-121,Cardiomegaly,0.6641198,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8261098,1.0
+DenseNet-121,Cardiomegaly,0.6982259,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.87714106,1.0
+DenseNet-121,Cardiomegaly,0.54088545,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.5721966,1.0
+DenseNet-121,Cardiomegaly,0.51145136,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.68468845,1.0
+DenseNet-121,Cardiomegaly,0.60398936,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6951773,1.0
+DenseNet-121,Cardiomegaly,0.7010918,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7951104,1.0
+DenseNet-121,Cardiomegaly,0.8287967,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8822053,1.0
+DenseNet-121,Cardiomegaly,0.6174109,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.75273883,1.0
+DenseNet-121,Cardiomegaly,0.73444927,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.79679435,1.0
+DenseNet-121,Cardiomegaly,0.65386426,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.74839145,1.0
+DenseNet-121,Cardiomegaly,0.6174318,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7150774,1.0
+DenseNet-121,Cardiomegaly,0.6094217,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.672247,1.0
+DenseNet-121,Cardiomegaly,0.8124091,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8241289,1.0
+DenseNet-121,Cardiomegaly,0.6979235,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7480032,1.0
+DenseNet-121,Cardiomegaly,0.7146911,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7949199,1.0
+DenseNet-121,Cardiomegaly,0.52401745,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.68781006,1.0
+DenseNet-121,Cardiomegaly,0.5566315,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.62351316,1.0
+DenseNet-121,Cardiomegaly,0.5487378,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.616152,1.0
+DenseNet-121,Cardiomegaly,0.6296008,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6661649,1.0
+DenseNet-121,Cardiomegaly,0.62206954,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.68150145,1.0
+DenseNet-121,Cardiomegaly,0.58178186,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.55126363,1.0
+DenseNet-121,Cardiomegaly,0.60806656,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8381219,1.0
+DenseNet-121,Cardiomegaly,0.6605603,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7447156,1.0
+DenseNet-121,Cardiomegaly,0.66152835,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6964751,1.0
+DenseNet-121,Cardiomegaly,0.5679347,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6368879,1.0
+DenseNet-121,Cardiomegaly,0.5573821,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6455858,1.0
+DenseNet-121,Cardiomegaly,0.5328146,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8775005,1.0
+DenseNet-121,Cardiomegaly,0.85948783,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.87639517,1.0
+DenseNet-121,Cardiomegaly,0.62973356,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.7334374,1.0
+DenseNet-121,Cardiomegaly,0.5885104,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6763062,1.0
+DenseNet-121,Cardiomegaly,0.555525,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6088647,1.0
+DenseNet-121,Cardiomegaly,0.4920007,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6253585,1.0
+DenseNet-121,Cardiomegaly,0.70948577,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.75480235,1.0
+DenseNet-121,Cardiomegaly,0.60392714,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.72202516,1.0
+DenseNet-121,Cardiomegaly,0.009922028,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8046875,1.0
+DenseNet-121,Cardiomegaly,0.7571472,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.78396136,1.0
+DenseNet-121,Cardiomegaly,0.8234768,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8995217,1.0
+DenseNet-121,Cardiomegaly,0.68470347,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.67884696,1.0
+DenseNet-121,Cardiomegaly,0.70351946,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.72166747,1.0
+DenseNet-121,Cardiomegaly,,0.0
+Mask-guided DenseNet-121,Cardiomegaly,0.5569218,0.0
+DenseNet-121,Cardiomegaly,0.5474712,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6086345,1.0
+DenseNet-121,Cardiomegaly,0.5987254,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6378884,1.0
+DenseNet-121,Cardiomegaly,0.81476605,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8870803,1.0
+DenseNet-121,Cardiomegaly,0.6338872,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.75406885,1.0
+DenseNet-121,Cardiomegaly,0.7055085,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.80159336,1.0
+DenseNet-121,Cardiomegaly,0.60082835,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.69157165,1.0
+DenseNet-121,Cardiomegaly,0.6934648,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6696919,1.0
+DenseNet-121,Cardiomegaly,0.6324598,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.70974547,1.0
+DenseNet-121,Cardiomegaly,0.5098812,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.75243986,1.0
+DenseNet-121,Cardiomegaly,0.6183051,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6875939,1.0
+DenseNet-121,Cardiomegaly,0.6620974,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6464079,1.0
+DenseNet-121,Cardiomegaly,0.9574767,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.9336339,1.0
+DenseNet-121,Cardiomegaly,0.5796375,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6588072,1.0
+DenseNet-121,Cardiomegaly,0.6592852,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.68895584,1.0
+DenseNet-121,Cardiomegaly,0.62201375,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.69716877,1.0
+DenseNet-121,Cardiomegaly,0.91074216,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.86154073,1.0
+DenseNet-121,Cardiomegaly,0.58421624,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.67638284,1.0
+DenseNet-121,Cardiomegaly,0.7478218,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8018353,1.0
+DenseNet-121,Cardiomegaly,0.7187306,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.79950064,1.0
+DenseNet-121,Cardiomegaly,0.5991788,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.74988943,1.0
+DenseNet-121,Cardiomegaly,0.5119397,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6676151,1.0
+DenseNet-121,Cardiomegaly,0.6380674,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.9724801,1.0
+DenseNet-121,Cardiomegaly,0.70146954,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.79391116,1.0
+DenseNet-121,Cardiomegaly,0.7709441,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8172342,1.0
+DenseNet-121,Cardiomegaly,0.61300045,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.6661075,1.0
+DenseNet-121,Cardiomegaly,0.698345,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.83493674,1.0
+DenseNet-121,Cardiomegaly,0.7810713,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.83830875,1.0
+DenseNet-121,Cardiomegaly,0.0001373291,0.0
+Mask-guided DenseNet-121,Cardiomegaly,,0.0
+DenseNet-121,Cardiomegaly,0.59461784,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.8180424,1.0
+DenseNet-121,Cardiomegaly,0.7702472,1.0
+Mask-guided DenseNet-121,Cardiomegaly,0.9270026,1.0
+DenseNet-121,Effusion,0.0065761623,0.0
+Mask-guided DenseNet-121,Effusion,0.008321619,0.0
+DenseNet-121,Effusion,0.15828529,1.0
+Mask-guided DenseNet-121,Effusion,0.13932072,0.0
+DenseNet-121,Effusion,0.024938209,0.0
+Mask-guided DenseNet-121,Effusion,0.027797397,1.0
+DenseNet-121,Effusion,0.0030402811,0.0
+Mask-guided DenseNet-121,Effusion,0.0047984733,0.0
+DenseNet-121,Effusion,0.20885937,0.0
+Mask-guided DenseNet-121,Effusion,0.20712969,1.0
+DenseNet-121,Effusion,0.03875082,0.0
+Mask-guided DenseNet-121,Effusion,0.05115802,0.0
+DenseNet-121,Effusion,0.16482961,1.0
+Mask-guided DenseNet-121,Effusion,0.12801018,0.0
+DenseNet-121,Effusion,0.0033347881,0.0
+Mask-guided DenseNet-121,Effusion,0.0042487993,0.0
+DenseNet-121,Effusion,0.12709007,1.0
+Mask-guided DenseNet-121,Effusion,0.109702006,0.0
+DenseNet-121,Effusion,0.061698794,0.0
+Mask-guided DenseNet-121,Effusion,0.11337477,0.0
+DenseNet-121,Effusion,0.006012829,0.0
+Mask-guided DenseNet-121,Effusion,0.007214983,0.0
+DenseNet-121,Effusion,0.065689504,0.0
+Mask-guided DenseNet-121,Effusion,0.10023916,0.0
+DenseNet-121,Effusion,0.14460975,0.0
+Mask-guided DenseNet-121,Effusion,0.1318911,0.0
+DenseNet-121,Effusion,0.039587565,0.0
+Mask-guided DenseNet-121,Effusion,0.03778345,0.0
+DenseNet-121,Effusion,0.26939783,1.0
+Mask-guided DenseNet-121,Effusion,0.2651109,1.0
+DenseNet-121,Effusion,0.04135459,1.0
+Mask-guided DenseNet-121,Effusion,0.0409562,0.0
+DenseNet-121,Effusion,0.01118646,0.0
+Mask-guided DenseNet-121,Effusion,0.0077337762,0.0
+DenseNet-121,Effusion,0.40496904,1.0
+Mask-guided DenseNet-121,Effusion,0.40147507,0.0
+DenseNet-121,Effusion,0.1661878,0.0
+Mask-guided DenseNet-121,Effusion,0.21535233,1.0
+DenseNet-121,Effusion,0.029528214,0.0
+Mask-guided DenseNet-121,Effusion,0.030906195,0.0
+DenseNet-121,Effusion,0.12693956,0.0
+Mask-guided DenseNet-121,Effusion,0.12767744,0.0
+DenseNet-121,Effusion,0.113517575,0.0
+Mask-guided DenseNet-121,Effusion,0.115357295,0.0
+DenseNet-121,Effusion,0.051859245,0.0
+Mask-guided DenseNet-121,Effusion,0.037551045,0.0
+DenseNet-121,Effusion,0.036279935,0.0
+Mask-guided DenseNet-121,Effusion,0.029958086,0.0
+DenseNet-121,Effusion,0.1091407,0.0
+Mask-guided DenseNet-121,Effusion,0.100099176,0.0
+DenseNet-121,Effusion,0.072857775,0.0
+Mask-guided DenseNet-121,Effusion,0.06161365,0.0
+DenseNet-121,Effusion,0.18623544,0.0
+Mask-guided DenseNet-121,Effusion,0.16456498,1.0
+DenseNet-121,Effusion,0.03860409,0.0
+Mask-guided DenseNet-121,Effusion,0.039761502,0.0
+DenseNet-121,Effusion,0.23318319,1.0
+Mask-guided DenseNet-121,Effusion,0.22111346,1.0
+DenseNet-121,Effusion,0.09098622,0.0
+Mask-guided DenseNet-121,Effusion,0.09013339,0.0
+DenseNet-121,Effusion,0.068112016,0.0
+Mask-guided DenseNet-121,Effusion,0.082476266,0.0
+DenseNet-121,Effusion,0.17956442,0.0
+Mask-guided DenseNet-121,Effusion,0.14489928,0.0
+DenseNet-121,Effusion,0.13837294,1.0
+Mask-guided DenseNet-121,Effusion,0.13992369,1.0
+DenseNet-121,Effusion,0.14532793,0.0
+Mask-guided DenseNet-121,Effusion,0.14839822,0.0
+DenseNet-121,Effusion,0.09394706,0.0
+Mask-guided DenseNet-121,Effusion,0.087207384,0.0
+DenseNet-121,Effusion,0.2459596,1.0
+Mask-guided DenseNet-121,Effusion,0.24598747,1.0
+DenseNet-121,Effusion,0.04931418,0.0
+Mask-guided DenseNet-121,Effusion,0.07780646,0.0
+DenseNet-121,Effusion,0.23781176,0.0
+Mask-guided DenseNet-121,Effusion,0.28589904,0.0
+DenseNet-121,Effusion,0.065078534,0.0
+Mask-guided DenseNet-121,Effusion,0.083656415,0.0
+DenseNet-121,Effusion,0.023270387,0.0
+Mask-guided DenseNet-121,Effusion,0.028901657,0.0
+DenseNet-121,Effusion,0.05191138,0.0
+Mask-guided DenseNet-121,Effusion,0.048416525,0.0
+DenseNet-121,Effusion,0.26809016,0.0
+Mask-guided DenseNet-121,Effusion,0.2926627,0.0
+DenseNet-121,Effusion,0.14650212,0.0
+Mask-guided DenseNet-121,Effusion,0.13944449,0.0
+DenseNet-121,Effusion,0.1011032,0.0
+Mask-guided DenseNet-121,Effusion,0.11068746,0.0
+DenseNet-121,Effusion,0.1024108,1.0
+Mask-guided DenseNet-121,Effusion,0.1022581,1.0
+DenseNet-121,Effusion,0.17055249,1.0
+Mask-guided DenseNet-121,Effusion,0.1967914,1.0
+DenseNet-121,Effusion,0.17475191,1.0
+Mask-guided DenseNet-121,Effusion,0.19535857,1.0
+DenseNet-121,Effusion,0.019829925,0.0
+Mask-guided DenseNet-121,Effusion,0.020613495,0.0
+DenseNet-121,Effusion,0.12258164,1.0
+Mask-guided DenseNet-121,Effusion,0.115785666,0.0
+DenseNet-121,Effusion,0.051315088,0.0
+Mask-guided DenseNet-121,Effusion,0.05383829,0.0
+DenseNet-121,Effusion,0.056254927,0.0
+Mask-guided DenseNet-121,Effusion,0.043712422,0.0
+DenseNet-121,Effusion,0.057646338,0.0
+Mask-guided DenseNet-121,Effusion,0.068915606,0.0
+DenseNet-121,Effusion,0.022194004,0.0
+Mask-guided DenseNet-121,Effusion,0.032402616,0.0
+DenseNet-121,Effusion,0.06671936,0.0
+Mask-guided DenseNet-121,Effusion,0.038300842,0.0
+DenseNet-121,Effusion,0.13862206,0.0
+Mask-guided DenseNet-121,Effusion,0.12754045,0.0
+DenseNet-121,Effusion,0.015389058,0.0
+Mask-guided DenseNet-121,Effusion,0.0038985559,0.0
+DenseNet-121,Effusion,0.28156707,0.0
+Mask-guided DenseNet-121,Effusion,0.2784546,0.0
+DenseNet-121,Effusion,0.0,0.0
+Mask-guided DenseNet-121,Effusion,0.06901053,0.0
+DenseNet-121,Effusion,0.031448044,0.0
+Mask-guided DenseNet-121,Effusion,0.018524392,0.0
+DenseNet-121,Effusion,0.008929375,0.0
+Mask-guided DenseNet-121,Effusion,0.026814923,0.0
+DenseNet-121,Effusion,0.16833483,0.0
+Mask-guided DenseNet-121,Effusion,0.16907406,0.0
+DenseNet-121,Effusion,0.00015679277,0.0
+Mask-guided DenseNet-121,Effusion,0.033973113,0.0
+DenseNet-121,Effusion,0.10006076,0.0
+Mask-guided DenseNet-121,Effusion,0.09189121,0.0
+DenseNet-121,Effusion,0.39922714,1.0
+Mask-guided DenseNet-121,Effusion,0.42661795,1.0
+DenseNet-121,Effusion,0.10658467,0.0
+Mask-guided DenseNet-121,Effusion,0.09996761,0.0
+DenseNet-121,Effusion,0.06468891,0.0
+Mask-guided DenseNet-121,Effusion,0.09403177,0.0
+DenseNet-121,Effusion,0.20619944,1.0
+Mask-guided DenseNet-121,Effusion,0.12284104,0.0
+DenseNet-121,Effusion,0.2787844,1.0
+Mask-guided DenseNet-121,Effusion,0.26441127,1.0
+DenseNet-121,Effusion,0.32552373,1.0
+Mask-guided DenseNet-121,Effusion,0.39426574,1.0
+DenseNet-121,Effusion,0.25898382,1.0
+Mask-guided DenseNet-121,Effusion,0.5393996,1.0
+DenseNet-121,Effusion,0.0189609,0.0
+Mask-guided DenseNet-121,Effusion,0.024240023,0.0
+DenseNet-121,Effusion,0.30789056,0.0
+Mask-guided DenseNet-121,Effusion,0.25492215,0.0
+DenseNet-121,Effusion,0.0,0.0
+Mask-guided DenseNet-121,Effusion,0.01388425,0.0
+DenseNet-121,Effusion,0.5102397,0.0
+Mask-guided DenseNet-121,Effusion,0.45306143,0.0
+DenseNet-121,Effusion,0.21680242,0.0
+Mask-guided DenseNet-121,Effusion,0.25322035,0.0
+DenseNet-121,Effusion,0.017721849,0.0
+Mask-guided DenseNet-121,Effusion,0.05489969,0.0
+DenseNet-121,Effusion,0.10249506,0.0
+Mask-guided DenseNet-121,Effusion,0.21596487,0.0
+DenseNet-121,Effusion,0.22047114,0.0
+Mask-guided DenseNet-121,Effusion,0.21762018,0.0
+DenseNet-121,Effusion,0.19403327,1.0
+Mask-guided DenseNet-121,Effusion,0.3957429,1.0
+DenseNet-121,Effusion,0.05687869,0.0
+Mask-guided DenseNet-121,Effusion,0.05429393,0.0
+DenseNet-121,Effusion,0.008135142,0.0
+Mask-guided DenseNet-121,Effusion,0.0021864385,0.0
+DenseNet-121,Effusion,0.12026145,0.0
+Mask-guided DenseNet-121,Effusion,0.05171391,0.0
+DenseNet-121,Effusion,0.0011683076,0.0
+Mask-guided DenseNet-121,Effusion,0.03368178,0.0
+DenseNet-121,Effusion,0.04868807,0.0
+Mask-guided DenseNet-121,Effusion,0.02583012,0.0
+DenseNet-121,Effusion,0.078929126,0.0
+Mask-guided DenseNet-121,Effusion,0.11597131,0.0
+DenseNet-121,Effusion,0.3391634,0.0
+Mask-guided DenseNet-121,Effusion,0.19584519,0.0
+DenseNet-121,Effusion,0.32488862,0.0
+Mask-guided DenseNet-121,Effusion,0.3023836,1.0
+DenseNet-121,Effusion,0.33320278,1.0
+Mask-guided DenseNet-121,Effusion,0.42484728,1.0
+DenseNet-121,Effusion,0.3641977,1.0
+Mask-guided DenseNet-121,Effusion,0.32420665,1.0
+DenseNet-121,Effusion,0.09908857,0.0
+Mask-guided DenseNet-121,Effusion,0.20113486,0.0
+DenseNet-121,Effusion,0.28946233,1.0
+Mask-guided DenseNet-121,Effusion,0.31623793,1.0
+DenseNet-121,Effusion,0.11051778,0.0
+Mask-guided DenseNet-121,Effusion,0.15962258,0.0
+DenseNet-121,Effusion,0.26393113,0.0
+Mask-guided DenseNet-121,Effusion,0.19463044,0.0
+DenseNet-121,Effusion,0.18719819,0.0
+Mask-guided DenseNet-121,Effusion,0.05505158,0.0
+DenseNet-121,Effusion,0.060839362,0.0
+Mask-guided DenseNet-121,Effusion,0.054001965,0.0
+DenseNet-121,Effusion,0.43143266,1.0
+Mask-guided DenseNet-121,Effusion,0.39653498,0.0
+DenseNet-121,Effusion,0.3089634,1.0
+Mask-guided DenseNet-121,Effusion,0.33812717,1.0
+DenseNet-121,Effusion,0.32252586,0.0
+Mask-guided DenseNet-121,Effusion,0.5114161,1.0
+DenseNet-121,Effusion,0.16682346,0.0
+Mask-guided DenseNet-121,Effusion,0.18709375,0.0
+DenseNet-121,Effusion,0.10617259,0.0
+Mask-guided DenseNet-121,Effusion,0.14322715,0.0
+DenseNet-121,Effusion,0.05738799,0.0
+Mask-guided DenseNet-121,Effusion,0.07433497,0.0
+DenseNet-121,Effusion,0.082637906,0.0
+Mask-guided DenseNet-121,Effusion,0.120015785,0.0
+DenseNet-121,Effusion,0.12411591,1.0
+Mask-guided DenseNet-121,Effusion,0.13118194,1.0
+DenseNet-121,Effusion,0.16168223,0.0
+Mask-guided DenseNet-121,Effusion,0.27996674,1.0
+DenseNet-121,Effusion,0.23875338,1.0
+Mask-guided DenseNet-121,Effusion,0.25927985,1.0
+DenseNet-121,Effusion,0.22553715,0.0
+Mask-guided DenseNet-121,Effusion,0.17111145,0.0
+DenseNet-121,Effusion,0.23750159,0.0
+Mask-guided DenseNet-121,Effusion,0.2806288,1.0
+DenseNet-121,Effusion,0.050196532,0.0
+Mask-guided DenseNet-121,Effusion,0.0073351506,0.0
+DenseNet-121,Effusion,0.068988934,0.0
+Mask-guided DenseNet-121,Effusion,0.028007444,0.0
+DenseNet-121,Effusion,0.1274901,0.0
+Mask-guided DenseNet-121,Effusion,0.10405144,0.0
+DenseNet-121,Effusion,0.43778878,1.0
+Mask-guided DenseNet-121,Effusion,0.36708602,0.0
+DenseNet-121,Effusion,0.2650106,0.0
+Mask-guided DenseNet-121,Effusion,0.039304443,0.0
+DenseNet-121,Effusion,0.12745012,1.0
+Mask-guided DenseNet-121,Effusion,0.1445068,0.0
+DenseNet-121,Effusion,0.056043897,0.0
+Mask-guided DenseNet-121,Effusion,0.05942858,0.0
+DenseNet-121,Effusion,0.14128695,0.0
+Mask-guided DenseNet-121,Effusion,0.1406459,0.0
+DenseNet-121,Effusion,0.2678808,0.0
+Mask-guided DenseNet-121,Effusion,0.29103348,0.0
+DenseNet-121,Effusion,0.0016229266,0.0
+Mask-guided DenseNet-121,Effusion,0.0024300828,0.0
+DenseNet-121,Effusion,0.119825624,0.0
+Mask-guided DenseNet-121,Effusion,0.119026065,0.0
+DenseNet-121,Effusion,0.062181205,0.0
+Mask-guided DenseNet-121,Effusion,0.020983186,0.0
+DenseNet-121,Effusion,0.33591294,0.0
+Mask-guided DenseNet-121,Effusion,0.30040917,0.0
+DenseNet-121,Effusion,0.031517502,0.0
+Mask-guided DenseNet-121,Effusion,0.053962313,0.0
+DenseNet-121,Effusion,0.32518938,0.0
+Mask-guided DenseNet-121,Effusion,0.30370542,0.0
+DenseNet-121,Effusion,0.33162928,1.0
+Mask-guided DenseNet-121,Effusion,0.3384217,1.0
+DenseNet-121,Effusion,2.5708345e-05,0.0
+Mask-guided DenseNet-121,Effusion,0.0,0.0
+DenseNet-121,Effusion,0.052224513,0.0
+Mask-guided DenseNet-121,Effusion,0.080054834,0.0
+DenseNet-121,Effusion,0.29033566,0.0
+Mask-guided DenseNet-121,Effusion,0.32990232,1.0
+DenseNet-121,Effusion,0.24036333,0.0
+Mask-guided DenseNet-121,Effusion,0.25129095,0.0
+DenseNet-121,Effusion,0.37299567,1.0
+Mask-guided DenseNet-121,Effusion,0.41918033,1.0
+DenseNet-121,Effusion,0.104700625,0.0
+Mask-guided DenseNet-121,Effusion,0.13174498,0.0
+DenseNet-121,Effusion,0.10093384,0.0
+Mask-guided DenseNet-121,Effusion,0.12364541,0.0
+DenseNet-121,Effusion,0.23755191,0.0
+Mask-guided DenseNet-121,Effusion,0.23032787,0.0
+DenseNet-121,Effusion,0.0009166694,0.0
+Mask-guided DenseNet-121,Effusion,0.047749657,0.0
+DenseNet-121,Effusion,0.16178688,0.0
+Mask-guided DenseNet-121,Effusion,0.18260609,0.0
+DenseNet-121,Effusion,0.00033904472,0.0
+Mask-guided DenseNet-121,Effusion,0.00010536993,0.0
+DenseNet-121,Effusion,0.10215304,0.0
+Mask-guided DenseNet-121,Effusion,0.12392373,0.0
+DenseNet-121,Effusion,2.2911985e-05,0.0
+Mask-guided DenseNet-121,Effusion,0.03815259,0.0
+DenseNet-121,Effusion,0.0060677133,0.0
+Mask-guided DenseNet-121,Effusion,0.16044337,0.0
+DenseNet-121,Effusion,0.28214356,0.0
+Mask-guided DenseNet-121,Effusion,0.2431533,0.0
+DenseNet-121,Effusion,0.03084137,0.0
+Mask-guided DenseNet-121,Effusion,0.0031685347,0.0
+DenseNet-121,Effusion,0.15388373,0.0
+Mask-guided DenseNet-121,Effusion,0.18718548,0.0
+DenseNet-121,Effusion,0.15740833,0.0
+Mask-guided DenseNet-121,Effusion,0.049121935,0.0
+DenseNet-121,Effusion,0.20565917,1.0
+Mask-guided DenseNet-121,Effusion,0.28102455,1.0
+DenseNet-121,Effusion,0.007001616,0.0
+Mask-guided DenseNet-121,Effusion,0.11344481,0.0
+DenseNet-121,Effusion,0.1705058,0.0
+Mask-guided DenseNet-121,Effusion,0.13677265,0.0
+DenseNet-121,Effusion,0.41099524,1.0
+Mask-guided DenseNet-121,Effusion,0.40738323,1.0
+DenseNet-121,Effusion,0.032457605,0.0
+Mask-guided DenseNet-121,Effusion,0.01411419,0.0
+DenseNet-121,Effusion,0.002056117,0.0
+Mask-guided DenseNet-121,Effusion,3.056105e-05,0.0
+DenseNet-121,Effusion,0.024448635,0.0
+Mask-guided DenseNet-121,Effusion,0.0011780921,0.0
+DenseNet-121,Effusion,0.41986486,1.0
+Mask-guided DenseNet-121,Effusion,0.5427553,1.0
+DenseNet-121,Effusion,0.023985377,0.0
+Mask-guided DenseNet-121,Effusion,0.039861117,0.0
+DenseNet-121,Effusion,0.1487565,0.0
+Mask-guided DenseNet-121,Effusion,0.12532231,0.0
+DenseNet-121,Effusion,2.3774093e-05,0.0
+Mask-guided DenseNet-121,Effusion,0.01756659,0.0
+DenseNet-121,Effusion,0.258776,0.0
+Mask-guided DenseNet-121,Effusion,0.2296339,0.0
+DenseNet-121,Infiltration,0.12342401,0.0
+Mask-guided DenseNet-121,Infiltration,0.11109099,0.0
+DenseNet-121,Infiltration,0.10292798,0.0
+Mask-guided DenseNet-121,Infiltration,0.09158741,0.0
+DenseNet-121,Infiltration,0.05964632,0.0
+Mask-guided DenseNet-121,Infiltration,0.047246873,0.0
+DenseNet-121,Infiltration,0.10920643,0.0
+Mask-guided DenseNet-121,Infiltration,0.08721292,0.0
+DenseNet-121,Infiltration,0.058413345,0.0
+Mask-guided DenseNet-121,Infiltration,0.050807264,0.0
+DenseNet-121,Infiltration,0.45805874,1.0
+Mask-guided DenseNet-121,Infiltration,0.42499226,1.0
+DenseNet-121,Infiltration,0.35357246,1.0
+Mask-guided DenseNet-121,Infiltration,0.34208784,0.0
+DenseNet-121,Infiltration,0.097951666,0.0
+Mask-guided DenseNet-121,Infiltration,0.010537333,0.0
+DenseNet-121,Infiltration,0.052464444,0.0
+Mask-guided DenseNet-121,Infiltration,0.06943848,1.0
+DenseNet-121,Infiltration,0.009837586,0.0
+Mask-guided DenseNet-121,Infiltration,0.005865375,0.0
+DenseNet-121,Infiltration,0.20516323,1.0
+Mask-guided DenseNet-121,Infiltration,0.1462389,0.0
+DenseNet-121,Infiltration,0.30338952,1.0
+Mask-guided DenseNet-121,Infiltration,0.37064567,0.0
+DenseNet-121,Infiltration,0.055304553,0.0
+Mask-guided DenseNet-121,Infiltration,0.07352206,0.0
+DenseNet-121,Infiltration,0.25610867,0.0
+Mask-guided DenseNet-121,Infiltration,0.3279878,1.0
+DenseNet-121,Infiltration,0.0,0.0
+Mask-guided DenseNet-121,Infiltration,2.8279044e-05,0.0
+DenseNet-121,Infiltration,0.3106595,0.0
+Mask-guided DenseNet-121,Infiltration,0.27602452,0.0
+DenseNet-121,Infiltration,0.5290242,1.0
+Mask-guided DenseNet-121,Infiltration,0.4553203,1.0
+DenseNet-121,Infiltration,0.010567813,0.0
+Mask-guided DenseNet-121,Infiltration,0.0011986416,0.0
+DenseNet-121,Infiltration,0.5385251,1.0
+Mask-guided DenseNet-121,Infiltration,0.51642495,1.0
+DenseNet-121,Infiltration,0.25443238,0.0
+Mask-guided DenseNet-121,Infiltration,0.22061671,0.0
+DenseNet-121,Infiltration,0.6810752,1.0
+Mask-guided DenseNet-121,Infiltration,0.60197496,1.0
+DenseNet-121,Infiltration,0.14672653,0.0
+Mask-guided DenseNet-121,Infiltration,0.14888053,0.0
+DenseNet-121,Infiltration,0.0966423,0.0
+Mask-guided DenseNet-121,Infiltration,0.11339333,1.0
+DenseNet-121,Infiltration,0.44466642,1.0
+Mask-guided DenseNet-121,Infiltration,0.40560928,1.0
+DenseNet-121,Infiltration,0.047202196,0.0
+Mask-guided DenseNet-121,Infiltration,0.023565935,0.0
+DenseNet-121,Infiltration,0.481664,1.0
+Mask-guided DenseNet-121,Infiltration,0.4806615,1.0
+DenseNet-121,Infiltration,0.3128446,0.0
+Mask-guided DenseNet-121,Infiltration,0.43081975,0.0
+DenseNet-121,Infiltration,0.64739203,1.0
+Mask-guided DenseNet-121,Infiltration,0.6106306,1.0
+DenseNet-121,Infiltration,0.61650753,1.0
+Mask-guided DenseNet-121,Infiltration,0.5799518,1.0
+DenseNet-121,Infiltration,0.27075908,1.0
+Mask-guided DenseNet-121,Infiltration,0.23530541,1.0
+DenseNet-121,Infiltration,0.13499066,0.0
+Mask-guided DenseNet-121,Infiltration,0.042781275,0.0
+DenseNet-121,Infiltration,0.41262054,0.0
+Mask-guided DenseNet-121,Infiltration,0.4005996,1.0
+DenseNet-121,Infiltration,0.4567604,1.0
+Mask-guided DenseNet-121,Infiltration,0.46248186,0.0
+DenseNet-121,Infiltration,0.24743661,0.0
+Mask-guided DenseNet-121,Infiltration,0.23878305,0.0
+DenseNet-121,Infiltration,0.31943414,1.0
+Mask-guided DenseNet-121,Infiltration,0.31169617,1.0
+DenseNet-121,Infiltration,0.17952935,0.0
+Mask-guided DenseNet-121,Infiltration,0.16160311,0.0
+DenseNet-121,Infiltration,0.616766,1.0
+Mask-guided DenseNet-121,Infiltration,0.5611645,1.0
+DenseNet-121,Infiltration,0.046054553,0.0
+Mask-guided DenseNet-121,Infiltration,0.057437703,0.0
+DenseNet-121,Infiltration,0.506193,1.0
+Mask-guided DenseNet-121,Infiltration,0.527013,0.0
+DenseNet-121,Infiltration,0.5987538,1.0
+Mask-guided DenseNet-121,Infiltration,0.57133174,1.0
+DenseNet-121,Infiltration,0.25251418,1.0
+Mask-guided DenseNet-121,Infiltration,0.1237556,0.0
+DenseNet-121,Infiltration,0.63921595,1.0
+Mask-guided DenseNet-121,Infiltration,0.58859247,1.0
+DenseNet-121,Infiltration,0.1887385,0.0
+Mask-guided DenseNet-121,Infiltration,0.1461324,0.0
+DenseNet-121,Infiltration,0.13459629,0.0
+Mask-guided DenseNet-121,Infiltration,0.0049602925,0.0
+DenseNet-121,Infiltration,0.033551406,0.0
+Mask-guided DenseNet-121,Infiltration,0.037187565,0.0
+DenseNet-121,Infiltration,0.18171635,0.0
+Mask-guided DenseNet-121,Infiltration,0.17527933,0.0
+DenseNet-121,Infiltration,0.01998142,0.0
+Mask-guided DenseNet-121,Infiltration,0.026158907,0.0
+DenseNet-121,Infiltration,0.086829424,0.0
+Mask-guided DenseNet-121,Infiltration,0.06392816,0.0
+DenseNet-121,Infiltration,0.03589192,0.0
+Mask-guided DenseNet-121,Infiltration,0.0338534,0.0
+DenseNet-121,Infiltration,0.051798917,0.0
+Mask-guided DenseNet-121,Infiltration,0.1192337,1.0
+DenseNet-121,Infiltration,0.05897019,0.0
+Mask-guided DenseNet-121,Infiltration,0.0019155056,0.0
+DenseNet-121,Infiltration,0.0,0.0
+Mask-guided DenseNet-121,Infiltration,0.0036322058,0.0
+DenseNet-121,Infiltration,0.18250489,0.0
+Mask-guided DenseNet-121,Infiltration,0.15325622,0.0
+DenseNet-121,Infiltration,0.17549734,0.0
+Mask-guided DenseNet-121,Infiltration,0.17234103,0.0
+DenseNet-121,Infiltration,0.013931972,0.0
+Mask-guided DenseNet-121,Infiltration,0.003944962,0.0
+DenseNet-121,Infiltration,0.03498469,0.0
+Mask-guided DenseNet-121,Infiltration,0.016874088,0.0
+DenseNet-121,Infiltration,0.026460927,0.0
+Mask-guided DenseNet-121,Infiltration,0.025116544,0.0
+DenseNet-121,Infiltration,0.12040831,0.0
+Mask-guided DenseNet-121,Infiltration,0.11111122,0.0
+DenseNet-121,Infiltration,0.0006713339,0.0
+Mask-guided DenseNet-121,Infiltration,0.0,0.0
+DenseNet-121,Infiltration,0.027663741,0.0
+Mask-guided DenseNet-121,Infiltration,0.08275657,0.0
+DenseNet-121,Infiltration,0.031588454,0.0
+Mask-guided DenseNet-121,Infiltration,0.08490241,0.0
+DenseNet-121,Infiltration,0.19093555,0.0
+Mask-guided DenseNet-121,Infiltration,0.16027091,0.0
+DenseNet-121,Infiltration,0.11155956,1.0
+Mask-guided DenseNet-121,Infiltration,0.13034591,1.0
+DenseNet-121,Infiltration,0.20507737,0.0
+Mask-guided DenseNet-121,Infiltration,0.19315298,0.0
+DenseNet-121,Infiltration,0.0114217345,0.0
+Mask-guided DenseNet-121,Infiltration,0.13220595,0.0
+DenseNet-121,Infiltration,0.09526636,0.0
+Mask-guided DenseNet-121,Infiltration,0.12813129,0.0
+DenseNet-121,Infiltration,0.13417937,0.0
+Mask-guided DenseNet-121,Infiltration,0.16497797,1.0
+DenseNet-121,Infiltration,0.13451712,1.0
+Mask-guided DenseNet-121,Infiltration,0.08194503,0.0
+DenseNet-121,Infiltration,0.44185537,1.0
+Mask-guided DenseNet-121,Infiltration,0.37907442,1.0
+DenseNet-121,Infiltration,0.21624231,0.0
+Mask-guided DenseNet-121,Infiltration,0.13185224,0.0
+DenseNet-121,Infiltration,0.22082597,1.0
+Mask-guided DenseNet-121,Infiltration,0.114965,0.0
+DenseNet-121,Infiltration,0.024374243,0.0
+Mask-guided DenseNet-121,Infiltration,0.009824862,0.0
+DenseNet-121,Infiltration,0.07674442,0.0
+Mask-guided DenseNet-121,Infiltration,0.061534304,0.0
+DenseNet-121,Infiltration,0.27066708,1.0
+Mask-guided DenseNet-121,Infiltration,0.20622504,1.0
+DenseNet-121,Infiltration,0.114839226,0.0
+Mask-guided DenseNet-121,Infiltration,0.03572734,0.0
+DenseNet-121,Infiltration,9.810865e-05,0.0
+Mask-guided DenseNet-121,Infiltration,0.00666518,0.0
+DenseNet-121,Infiltration,0.028040243,0.0
+Mask-guided DenseNet-121,Infiltration,0.014467527,0.0
+DenseNet-121,Infiltration,0.010791697,0.0
+Mask-guided DenseNet-121,Infiltration,0.03184419,0.0
+DenseNet-121,Infiltration,0.0023968373,0.0
+Mask-guided DenseNet-121,Infiltration,0.0019200194,0.0
+DenseNet-121,Infiltration,0.06696243,0.0
+Mask-guided DenseNet-121,Infiltration,0.06509953,0.0
+DenseNet-121,Infiltration,0.2486791,1.0
+Mask-guided DenseNet-121,Infiltration,0.16432646,0.0
+DenseNet-121,Infiltration,0.057772994,0.0
+Mask-guided DenseNet-121,Infiltration,0.048641685,0.0
+DenseNet-121,Infiltration,0.24703625,1.0
+Mask-guided DenseNet-121,Infiltration,0.14135258,0.0
+DenseNet-121,Infiltration,0.13563702,0.0
+Mask-guided DenseNet-121,Infiltration,0.14334473,0.0
+DenseNet-121,Infiltration,0.1036097,0.0
+Mask-guided DenseNet-121,Infiltration,0.11416968,0.0
+DenseNet-121,Infiltration,0.3261884,0.0
+Mask-guided DenseNet-121,Infiltration,0.17358933,0.0
+DenseNet-121,Infiltration,0.18584809,0.0
+Mask-guided DenseNet-121,Infiltration,0.16047435,0.0
+DenseNet-121,Infiltration,0.103802286,0.0
+Mask-guided DenseNet-121,Infiltration,0.13636199,0.0
+DenseNet-121,Infiltration,0.38981196,1.0
+Mask-guided DenseNet-121,Infiltration,0.27583838,1.0
+DenseNet-121,Infiltration,0.06246127,0.0
+Mask-guided DenseNet-121,Infiltration,0.07213148,0.0
+DenseNet-121,Infiltration,0.23318388,1.0
+Mask-guided DenseNet-121,Infiltration,0.16726209,1.0
+DenseNet-121,Infiltration,0.058909737,0.0
+Mask-guided DenseNet-121,Infiltration,0.050602157,0.0
+DenseNet-121,Infiltration,0.09758081,1.0
+Mask-guided DenseNet-121,Infiltration,0.111948065,1.0
+DenseNet-121,Infiltration,0.022314172,0.0
+Mask-guided DenseNet-121,Infiltration,0.020163665,0.0
+DenseNet-121,Infiltration,0.04985521,0.0
+Mask-guided DenseNet-121,Infiltration,0.06201673,0.0
+DenseNet-121,Infiltration,0.030397747,0.0
+Mask-guided DenseNet-121,Infiltration,0.09127803,0.0
+DenseNet-121,Infiltration,0.11545761,0.0
+Mask-guided DenseNet-121,Infiltration,0.087598585,0.0
+DenseNet-121,Infiltration,0.16824271,0.0
+Mask-guided DenseNet-121,Infiltration,0.14161262,0.0
+DenseNet-121,Infiltration,0.11544377,0.0
+Mask-guided DenseNet-121,Infiltration,0.07844036,0.0
+DenseNet-121,Infiltration,0.20473732,1.0
+Mask-guided DenseNet-121,Infiltration,0.12980461,0.0
+DenseNet-121,Infiltration,0.043490514,0.0
+Mask-guided DenseNet-121,Infiltration,0.100837365,0.0
+DenseNet-121,Infiltration,0.026559245,0.0
+Mask-guided DenseNet-121,Infiltration,0.03127377,0.0
+DenseNet-121,Infiltration,0.0,0.0
+Mask-guided DenseNet-121,Infiltration,0.0,0.0
+DenseNet-121,Infiltration,0.12541758,0.0
+Mask-guided DenseNet-121,Infiltration,0.0669602,0.0
+DenseNet-121,Infiltration,0.05066862,0.0
+Mask-guided DenseNet-121,Infiltration,0.040761515,0.0
+DenseNet-121,Infiltration,0.08969803,0.0
+Mask-guided DenseNet-121,Infiltration,0.09443668,0.0
+DenseNet-121,Infiltration,0.0937503,0.0
+Mask-guided DenseNet-121,Infiltration,0.039020576,0.0
+DenseNet-121,Infiltration,0.02629162,0.0
+Mask-guided DenseNet-121,Infiltration,0.011868472,0.0
+DenseNet-121,Infiltration,0.09433085,0.0
+Mask-guided DenseNet-121,Infiltration,0.04249053,0.0
+DenseNet-121,Infiltration,0.0,0.0
+Mask-guided DenseNet-121,Infiltration,0.012678044,0.0
+DenseNet-121,Infiltration,0.1017548,1.0
+Mask-guided DenseNet-121,Infiltration,0.060988236,0.0
+DenseNet-121,Infiltration,0.095207594,0.0
+Mask-guided DenseNet-121,Infiltration,0.21936564,1.0
+DenseNet-121,Infiltration,0.08014376,0.0
+Mask-guided DenseNet-121,Infiltration,0.052800428,0.0
+DenseNet-121,Infiltration,0.061166767,0.0
+Mask-guided DenseNet-121,Infiltration,0.06198015,0.0
+DenseNet-121,Infiltration,0.32770386,0.0
+Mask-guided DenseNet-121,Infiltration,0.2748608,0.0
+DenseNet-121,Infiltration,0.16445963,0.0
+Mask-guided DenseNet-121,Infiltration,0.15045872,0.0
+DenseNet-121,Infiltration,0.052626047,0.0
+Mask-guided DenseNet-121,Infiltration,0.029916402,0.0
+DenseNet-121,Infiltration,0.106665865,0.0
+Mask-guided DenseNet-121,Infiltration,0.08907645,0.0
+DenseNet-121,Infiltration,0.1013015,0.0
+Mask-guided DenseNet-121,Infiltration,0.16051367,0.0
+DenseNet-121,Infiltration,0.06402072,0.0
+Mask-guided DenseNet-121,Infiltration,0.06434431,0.0
+DenseNet-121,Infiltration,0.12504083,1.0
+Mask-guided DenseNet-121,Infiltration,0.09709217,0.0
+DenseNet-121,Infiltration,0.06277976,0.0
+Mask-guided DenseNet-121,Infiltration,0.08879235,0.0
+DenseNet-121,Infiltration,0.17467414,0.0
+Mask-guided DenseNet-121,Infiltration,0.15376987,1.0
+DenseNet-121,Mass,0.0,0.0
+Mask-guided DenseNet-121,Mass,0.0065721734,0.0
+DenseNet-121,Mass,0.0014135838,0.0
+Mask-guided DenseNet-121,Mass,0.0027103242,0.0
+DenseNet-121,Mass,0.0604959,0.0
+Mask-guided DenseNet-121,Mass,0.045040898,0.0
+DenseNet-121,Mass,0.18660879,0.0
+Mask-guided DenseNet-121,Mass,0.16958907,0.0
+DenseNet-121,Mass,0.07873326,0.0
+Mask-guided DenseNet-121,Mass,0.074256934,0.0
+DenseNet-121,Mass,0.023600604,0.0
+Mask-guided DenseNet-121,Mass,0.0015872908,0.0
+DenseNet-121,Mass,0.29951566,1.0
+Mask-guided DenseNet-121,Mass,0.2900868,1.0
+DenseNet-121,Mass,0.40047243,1.0
+Mask-guided DenseNet-121,Mass,0.39701092,1.0
+DenseNet-121,Mass,0.009283102,0.0
+Mask-guided DenseNet-121,Mass,0.009789565,0.0
+DenseNet-121,Mass,0.030436268,0.0
+Mask-guided DenseNet-121,Mass,0.03807065,0.0
+DenseNet-121,Mass,0.3097027,0.0
+Mask-guided DenseNet-121,Mass,0.31899625,0.0
+DenseNet-121,Mass,0.062057056,0.0
+Mask-guided DenseNet-121,Mass,0.055997703,0.0
+DenseNet-121,Mass,0.0,0.0
+Mask-guided DenseNet-121,Mass,0.03570493,0.0
+DenseNet-121,Mass,0.022958212,0.0
+Mask-guided DenseNet-121,Mass,0.04096441,0.0
+DenseNet-121,Mass,0.0,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.04023119,0.0
+Mask-guided DenseNet-121,Mass,0.044644926,0.0
+DenseNet-121,Mass,0.021547727,0.0
+Mask-guided DenseNet-121,Mass,0.037286352,0.0
+DenseNet-121,Mass,0.255527,0.0
+Mask-guided DenseNet-121,Mass,0.29365528,1.0
+DenseNet-121,Mass,0.2803264,1.0
+Mask-guided DenseNet-121,Mass,0.14450921,0.0
+DenseNet-121,Mass,0.68025446,1.0
+Mask-guided DenseNet-121,Mass,0.6770002,1.0
+DenseNet-121,Mass,0.626699,1.0
+Mask-guided DenseNet-121,Mass,0.6091609,1.0
+DenseNet-121,Mass,0.38922825,0.0
+Mask-guided DenseNet-121,Mass,0.49355206,1.0
+DenseNet-121,Mass,0.22901091,1.0
+Mask-guided DenseNet-121,Mass,0.30549738,1.0
+DenseNet-121,Mass,0.46884462,1.0
+Mask-guided DenseNet-121,Mass,0.48495376,1.0
+DenseNet-121,Mass,0.10825791,0.0
+Mask-guided DenseNet-121,Mass,0.09710048,0.0
+DenseNet-121,Mass,0.0442323,0.0
+Mask-guided DenseNet-121,Mass,0.04141242,0.0
+DenseNet-121,Mass,0.042363603,0.0
+Mask-guided DenseNet-121,Mass,0.042235654,0.0
+DenseNet-121,Mass,0.077089794,0.0
+Mask-guided DenseNet-121,Mass,0.09781325,0.0
+DenseNet-121,Mass,0.0,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.11138963,0.0
+Mask-guided DenseNet-121,Mass,0.100356966,0.0
+DenseNet-121,Mass,0.05760389,0.0
+Mask-guided DenseNet-121,Mass,0.054201312,0.0
+DenseNet-121,Mass,0.03780044,0.0
+Mask-guided DenseNet-121,Mass,0.030629994,0.0
+DenseNet-121,Mass,0.0021065024,0.0
+Mask-guided DenseNet-121,Mass,0.0064578773,0.0
+DenseNet-121,Mass,0.49397588,1.0
+Mask-guided DenseNet-121,Mass,0.49455956,1.0
+DenseNet-121,Mass,0.0009363991,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.09111212,0.0
+Mask-guided DenseNet-121,Mass,0.08102718,0.0
+DenseNet-121,Mass,0.014780352,0.0
+Mask-guided DenseNet-121,Mass,0.01597874,0.0
+DenseNet-121,Mass,0.03727995,0.0
+Mask-guided DenseNet-121,Mass,0.039611477,0.0
+DenseNet-121,Mass,0.18750133,0.0
+Mask-guided DenseNet-121,Mass,0.262402,1.0
+DenseNet-121,Mass,0.021817792,0.0
+Mask-guided DenseNet-121,Mass,0.019978333,0.0
+DenseNet-121,Mass,0.0,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.062106427,0.0
+Mask-guided DenseNet-121,Mass,0.05341862,0.0
+DenseNet-121,Mass,0.057695325,0.0
+Mask-guided DenseNet-121,Mass,0.056849975,0.0
+DenseNet-121,Mass,0.030746622,0.0
+Mask-guided DenseNet-121,Mass,0.051102854,0.0
+DenseNet-121,Mass,0.07798393,0.0
+Mask-guided DenseNet-121,Mass,0.08167916,0.0
+DenseNet-121,Mass,0.059745226,0.0
+Mask-guided DenseNet-121,Mass,0.05475875,0.0
+DenseNet-121,Mass,0.1914596,1.0
+Mask-guided DenseNet-121,Mass,0.19765837,1.0
+DenseNet-121,Mass,0.2083726,0.0
+Mask-guided DenseNet-121,Mass,0.22877389,0.0
+DenseNet-121,Mass,0.065263204,0.0
+Mask-guided DenseNet-121,Mass,0.19713421,0.0
+DenseNet-121,Mass,,0.0
+Mask-guided DenseNet-121,Mass,0.057788268,0.0
+DenseNet-121,Mass,,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.0,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.32153752,0.0
+Mask-guided DenseNet-121,Mass,0.3374557,1.0
+DenseNet-121,Mass,0.07670954,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.55065536,1.0
+Mask-guided DenseNet-121,Mass,0.52895904,1.0
+DenseNet-121,Mass,0.119085215,0.0
+Mask-guided DenseNet-121,Mass,0.13055909,0.0
+DenseNet-121,Mass,1.4521434e-05,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.031825777,0.0
+Mask-guided DenseNet-121,Mass,0.015681349,0.0
+DenseNet-121,Mass,0.31995395,1.0
+Mask-guided DenseNet-121,Mass,0.3524721,1.0
+DenseNet-121,Mass,0.06657692,0.0
+Mask-guided DenseNet-121,Mass,0.060871612,0.0
+DenseNet-121,Mass,,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.07109603,0.0
+Mask-guided DenseNet-121,Mass,0.07799806,0.0
+DenseNet-121,Mass,0.12318088,0.0
+Mask-guided DenseNet-121,Mass,0.0036107616,0.0
+DenseNet-121,Mass,0.13138206,0.0
+Mask-guided DenseNet-121,Mass,0.1390875,0.0
+DenseNet-121,Mass,0.027082378,0.0
+Mask-guided DenseNet-121,Mass,0.029751454,0.0
+DenseNet-121,Mass,0.0,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.006781783,0.0
+Mask-guided DenseNet-121,Mass,0.005440872,0.0
+DenseNet-121,Mass,0.36460954,1.0
+Mask-guided DenseNet-121,Mass,0.37385318,1.0
+DenseNet-121,Mass,0.0,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.049875367,0.0
+Mask-guided DenseNet-121,Mass,0.05363705,0.0
+DenseNet-121,Mass,0.0,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.16467024,0.0
+Mask-guided DenseNet-121,Mass,0.40695986,0.0
+DenseNet-121,Mass,0.1843217,0.0
+Mask-guided DenseNet-121,Mass,0.49154648,1.0
+DenseNet-121,Mass,0.10382495,0.0
+Mask-guided DenseNet-121,Mass,0.11818169,0.0
+DenseNet-121,Mass,0.13012803,0.0
+Mask-guided DenseNet-121,Mass,0.011997738,0.0
+DenseNet-121,Mass,0.14260013,0.0
+Mask-guided DenseNet-121,Mass,0.15721129,1.0
+DenseNet-121,Mass,0.009464034,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.0,0.0
+Mask-guided DenseNet-121,Mass,0.0,0.0
+DenseNet-121,Mass,0.06687003,0.0
+Mask-guided DenseNet-121,Mass,0.06365133,0.0
+DenseNet-121,Mass,0.04658168,0.0
+Mask-guided DenseNet-121,Mass,0.051316302,0.0
+DenseNet-121,Mass,0.086421356,1.0
+Mask-guided DenseNet-121,Mass,0.09285793,0.0
+DenseNet-121,Mass,0.0591592,0.0
+Mask-guided DenseNet-121,Mass,0.0800974,0.0
+DenseNet-121,Mass,0.0,0.0
+Mask-guided DenseNet-121,Mass,0.016245523,0.0
+DenseNet-121,Mass,0.26063135,0.0
+Mask-guided DenseNet-121,Mass,0.036556758,0.0
+DenseNet-121,Mass,0.06863502,0.0
+Mask-guided DenseNet-121,Mass,0.036963064,0.0
+DenseNet-121,Nodule,0.06551385,0.0
+Mask-guided DenseNet-121,Nodule,0.054485485,0.0
+DenseNet-121,Nodule,0.020054456,0.0
+Mask-guided DenseNet-121,Nodule,0.019886518,0.0
+DenseNet-121,Nodule,0.010704345,0.0
+Mask-guided DenseNet-121,Nodule,0.012852597,0.0
+DenseNet-121,Nodule,0.0,0.0
+Mask-guided DenseNet-121,Nodule,0.0,0.0
+DenseNet-121,Nodule,0.037480332,0.0
+Mask-guided DenseNet-121,Nodule,0.053792417,0.0
+DenseNet-121,Nodule,0.015332158,0.0
+Mask-guided DenseNet-121,Nodule,0.0,0.0
+DenseNet-121,Nodule,0.0,0.0
+Mask-guided DenseNet-121,Nodule,0.014329624,0.0
+DenseNet-121,Nodule,0.04812492,0.0
+Mask-guided DenseNet-121,Nodule,0.06489725,0.0
+DenseNet-121,Nodule,0.0058262316,0.0
+Mask-guided DenseNet-121,Nodule,0.0,0.0
+DenseNet-121,Nodule,0.004869262,0.0
+Mask-guided DenseNet-121,Nodule,0.005007913,0.0
+DenseNet-121,Nodule,0.025896203,0.0
+Mask-guided DenseNet-121,Nodule,0.026667139,0.0
+DenseNet-121,Nodule,0.04696107,0.0
+Mask-guided DenseNet-121,Nodule,0.06210548,0.0
+DenseNet-121,Nodule,0.014376634,0.0
+Mask-guided DenseNet-121,Nodule,0.017256532,0.0
+DenseNet-121,Nodule,0.0073415805,0.0
+Mask-guided DenseNet-121,Nodule,0.009503885,0.0
+DenseNet-121,Nodule,0.018486261,0.0
+Mask-guided DenseNet-121,Nodule,0.029149083,0.0
+DenseNet-121,Nodule,0.009291628,0.0
+Mask-guided DenseNet-121,Nodule,0.007888163,0.0
+DenseNet-121,Nodule,0.0,0.0
+Mask-guided DenseNet-121,Nodule,0.0022968804,0.0
+DenseNet-121,Nodule,0.00022910551,0.0
+Mask-guided DenseNet-121,Nodule,0.0,0.0
+DenseNet-121,Nodule,0.015593628,0.0
+Mask-guided DenseNet-121,Nodule,0.016957711,0.0
+DenseNet-121,Nodule,0.0017390696,0.0
+Mask-guided DenseNet-121,Nodule,0.0,0.0
+DenseNet-121,Nodule,0.0071703843,0.0
+Mask-guided DenseNet-121,Nodule,0.009427179,0.0
+DenseNet-121,Nodule,0.0044497657,0.0
+Mask-guided DenseNet-121,Nodule,0.0051471083,0.0
+DenseNet-121,Nodule,0.001585752,0.0
+Mask-guided DenseNet-121,Nodule,0.003172424,0.0
+DenseNet-121,Nodule,0.04223501,0.0
+Mask-guided DenseNet-121,Nodule,0.048341878,0.0
+DenseNet-121,Nodule,0.013033583,0.0
+Mask-guided DenseNet-121,Nodule,0.015352676,0.0
+DenseNet-121,Nodule,0.0051283613,0.0
+Mask-guided DenseNet-121,Nodule,0.022467503,0.0
+DenseNet-121,Nodule,4.7416146e-05,0.0
+Mask-guided DenseNet-121,Nodule,0.0021633944,0.0
+DenseNet-121,Nodule,0.031067993,0.0
+Mask-guided DenseNet-121,Nodule,0.027936704,0.0
+DenseNet-121,Nodule,0.0,0.0
+Mask-guided DenseNet-121,Nodule,,0.0
+DenseNet-121,Nodule,0.0,0.0
+Mask-guided DenseNet-121,Nodule,0.014059605,0.0
+DenseNet-121,Nodule,0.011498074,0.0
+Mask-guided DenseNet-121,Nodule,0.010071457,0.0
+DenseNet-121,Nodule,0.04089424,0.0
+Mask-guided DenseNet-121,Nodule,0.043261964,0.0
+DenseNet-121,Nodule,0.0026376094,0.0
+Mask-guided DenseNet-121,Nodule,0.00079058186,0.0
+DenseNet-121,Nodule,0.009961485,0.0
+Mask-guided DenseNet-121,Nodule,0.009380357,0.0
+DenseNet-121,Nodule,0.021907033,0.0
+Mask-guided DenseNet-121,Nodule,0.0060423375,0.0
+DenseNet-121,Nodule,0.030553052,0.0
+Mask-guided DenseNet-121,Nodule,0.0015331251,0.0
+DenseNet-121,Nodule,0.011987669,0.0
+Mask-guided DenseNet-121,Nodule,0.012172063,0.0
+DenseNet-121,Nodule,0.02596855,0.0
+Mask-guided DenseNet-121,Nodule,0.013151469,0.0
+DenseNet-121,Nodule,0.0062687574,0.0
+Mask-guided DenseNet-121,Nodule,0.0075554117,0.0
+DenseNet-121,Nodule,5.39708e-05,0.0
+Mask-guided DenseNet-121,Nodule,,0.0
+DenseNet-121,Nodule,0.0,0.0
+Mask-guided DenseNet-121,Nodule,0.0,0.0
+DenseNet-121,Nodule,0.040401656,0.0
+Mask-guided DenseNet-121,Nodule,0.0418048,0.0
+DenseNet-121,Nodule,0.016594091,0.0
+Mask-guided DenseNet-121,Nodule,0.020654893,0.0
+DenseNet-121,Nodule,0.0,0.0
+Mask-guided DenseNet-121,Nodule,0.0,0.0
+DenseNet-121,Nodule,0.028159,0.0
+Mask-guided DenseNet-121,Nodule,,0.0
+DenseNet-121,Nodule,0.018487664,0.0
+Mask-guided DenseNet-121,Nodule,0.020817602,0.0
+DenseNet-121,Nodule,0.000809781,0.0
+Mask-guided DenseNet-121,Nodule,0.0015266523,0.0
+DenseNet-121,Nodule,0.023174282,0.0
+Mask-guided DenseNet-121,Nodule,0.0,0.0
+DenseNet-121,Nodule,0.0021223046,0.0
+Mask-guided DenseNet-121,Nodule,0.002303834,0.0
+DenseNet-121,Nodule,0.012284728,0.0
+Mask-guided DenseNet-121,Nodule,0.04920307,0.0
+DenseNet-121,Nodule,0.01951698,0.0
+Mask-guided DenseNet-121,Nodule,0.012280025,0.0
+DenseNet-121,Nodule,0.009236959,0.0
+Mask-guided DenseNet-121,Nodule,0.011853694,0.0
+DenseNet-121,Nodule,0.0078966655,0.0
+Mask-guided DenseNet-121,Nodule,0.008971249,0.0
+DenseNet-121,Nodule,0.005773807,0.0
+Mask-guided DenseNet-121,Nodule,0.008098998,0.0
+DenseNet-121,Nodule,0.0,0.0
+Mask-guided DenseNet-121,Nodule,,0.0
+DenseNet-121,Nodule,0.012593,0.0
+Mask-guided DenseNet-121,Nodule,0.010804434,0.0
+DenseNet-121,Nodule,0.0,0.0
+Mask-guided DenseNet-121,Nodule,0.0,0.0
+DenseNet-121,Nodule,0.0113160955,0.0
+Mask-guided DenseNet-121,Nodule,0.01718891,0.0
+DenseNet-121,Nodule,0.02243377,1.0
+Mask-guided DenseNet-121,Nodule,0.029861411,1.0
+DenseNet-121,Nodule,0.021392703,0.0
+Mask-guided DenseNet-121,Nodule,0.01157711,0.0
+DenseNet-121,Nodule,0.0069987047,0.0
+Mask-guided DenseNet-121,Nodule,0.009335373,0.0
+DenseNet-121,Nodule,0.02600196,1.0
+Mask-guided DenseNet-121,Nodule,0.017968351,0.0
+DenseNet-121,Nodule,0.029215999,0.0
+Mask-guided DenseNet-121,Nodule,0.038989477,1.0
+DenseNet-121,Nodule,0.020900296,0.0
+Mask-guided DenseNet-121,Nodule,0.013838149,0.0
+DenseNet-121,Nodule,0.010908896,0.0
+Mask-guided DenseNet-121,Nodule,0.020051904,0.0
+DenseNet-121,Nodule,0.0,0.0
+Mask-guided DenseNet-121,Nodule,0.05284913,0.0
+DenseNet-121,Nodule,0.03249834,0.0
+Mask-guided DenseNet-121,Nodule,0.03419156,0.0
+DenseNet-121,Nodule,0.022453852,0.0
+Mask-guided DenseNet-121,Nodule,0.037653785,0.0
+DenseNet-121,Nodule,0.041074965,0.0
+Mask-guided DenseNet-121,Nodule,0.03853378,0.0
+DenseNet-121,Nodule,0.018904667,0.0
+Mask-guided DenseNet-121,Nodule,0.018107282,0.0
+DenseNet-121,Nodule,0.0098049715,0.0
+Mask-guided DenseNet-121,Nodule,0.012372283,0.0
+DenseNet-121,Nodule,0.0,0.0
+Mask-guided DenseNet-121,Nodule,0.0,0.0
+DenseNet-121,Nodule,4.1603605e-05,0.0
+Mask-guided DenseNet-121,Nodule,0.0,0.0
+DenseNet-121,Nodule,0.01704051,0.0
+Mask-guided DenseNet-121,Nodule,0.052099995,0.0
+DenseNet-121,Nodule,0.00015578084,0.0
+Mask-guided DenseNet-121,Nodule,0.0,0.0
+DenseNet-121,Nodule,0.01611628,0.0
+Mask-guided DenseNet-121,Nodule,0.01331597,0.0
+DenseNet-121,Nodule,0.00017236812,0.0
+Mask-guided DenseNet-121,Nodule,0.003317021,0.0
+DenseNet-121,Nodule,0.0013675024,0.0
+Mask-guided DenseNet-121,Nodule,0.0028161267,0.0
+DenseNet-121,Nodule,0.006901767,0.0
+Mask-guided DenseNet-121,Nodule,0.008339988,0.0
+DenseNet-121,Pneumonia,,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.1979329,0.0
+Mask-guided DenseNet-121,Pneumonia,0.20553936,1.0
+DenseNet-121,Pneumonia,0.15959838,0.0
+Mask-guided DenseNet-121,Pneumonia,0.39356604,1.0
+DenseNet-121,Pneumonia,0.501888,0.0
+Mask-guided DenseNet-121,Pneumonia,0.2814098,0.0
+DenseNet-121,Pneumonia,,0.0
+Mask-guided DenseNet-121,Pneumonia,,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,,0.0
+DenseNet-121,Pneumonia,0.47281748,1.0
+Mask-guided DenseNet-121,Pneumonia,0.04388784,0.0
+DenseNet-121,Pneumonia,0.45881352,1.0
+Mask-guided DenseNet-121,Pneumonia,0.6217196,1.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0014489667,0.0
+DenseNet-121,Pneumonia,0.3844265,1.0
+Mask-guided DenseNet-121,Pneumonia,0.10150471,0.0
+DenseNet-121,Pneumonia,,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.016647957,0.0
+DenseNet-121,Pneumonia,0.77521294,1.0
+Mask-guided DenseNet-121,Pneumonia,0.7946885,1.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.9923407,1.0
+Mask-guided DenseNet-121,Pneumonia,0.8832099,1.0
+DenseNet-121,Pneumonia,0.13930021,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0674081,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.04907008,0.0
+Mask-guided DenseNet-121,Pneumonia,0.7151837,1.0
+DenseNet-121,Pneumonia,0.5486159,0.0
+Mask-guided DenseNet-121,Pneumonia,0.67832583,1.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.41029784,1.0
+DenseNet-121,Pneumonia,0.4846807,1.0
+Mask-guided DenseNet-121,Pneumonia,0.5318968,1.0
+DenseNet-121,Pneumonia,0.40329844,0.0
+Mask-guided DenseNet-121,Pneumonia,0.10511313,0.0
+DenseNet-121,Pneumonia,0.0019364619,0.0
+Mask-guided DenseNet-121,Pneumonia,0.39106867,1.0
+DenseNet-121,Pneumonia,0.10156333,0.0
+Mask-guided DenseNet-121,Pneumonia,0.25809082,0.0
+DenseNet-121,Pneumonia,0.0015233532,0.0
+Mask-guided DenseNet-121,Pneumonia,0.11806398,0.0
+DenseNet-121,Pneumonia,0.089604504,0.0
+Mask-guided DenseNet-121,Pneumonia,0.23599927,1.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.45797348,1.0
+DenseNet-121,Pneumonia,0.35982865,1.0
+Mask-guided DenseNet-121,Pneumonia,0.3819674,1.0
+DenseNet-121,Pneumonia,3.8146973e-06,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.37425572,1.0
+Mask-guided DenseNet-121,Pneumonia,0.3764526,0.0
+DenseNet-121,Pneumonia,0.04102427,0.0
+Mask-guided DenseNet-121,Pneumonia,0.07316914,0.0
+DenseNet-121,Pneumonia,0.025194136,0.0
+Mask-guided DenseNet-121,Pneumonia,0.17285943,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.19005585,0.0
+DenseNet-121,Pneumonia,0.21060795,0.0
+Mask-guided DenseNet-121,Pneumonia,0.9506546,1.0
+DenseNet-121,Pneumonia,0.337899,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.010813379,0.0
+Mask-guided DenseNet-121,Pneumonia,0.3286219,0.0
+DenseNet-121,Pneumonia,0.3936549,1.0
+Mask-guided DenseNet-121,Pneumonia,0.59780616,1.0
+DenseNet-121,Pneumonia,0.07234739,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0029239077,0.0
+DenseNet-121,Pneumonia,0.36660907,1.0
+Mask-guided DenseNet-121,Pneumonia,0.1835757,0.0
+DenseNet-121,Pneumonia,0.9928809,1.0
+Mask-guided DenseNet-121,Pneumonia,0.91793585,1.0
+DenseNet-121,Pneumonia,0.39105123,0.0
+Mask-guided DenseNet-121,Pneumonia,0.57558435,1.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.46848094,1.0
+Mask-guided DenseNet-121,Pneumonia,0.15204287,0.0
+DenseNet-121,Pneumonia,0.6274319,1.0
+Mask-guided DenseNet-121,Pneumonia,0.72800463,1.0
+DenseNet-121,Pneumonia,0.011351827,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.12010382,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.88249654,1.0
+Mask-guided DenseNet-121,Pneumonia,0.9927451,1.0
+DenseNet-121,Pneumonia,,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,,0.0
+Mask-guided DenseNet-121,Pneumonia,0.04449463,0.0
+DenseNet-121,Pneumonia,0.027867882,0.0
+Mask-guided DenseNet-121,Pneumonia,0.05524531,0.0
+DenseNet-121,Pneumonia,0.078531384,0.0
+Mask-guided DenseNet-121,Pneumonia,0.37143558,1.0
+DenseNet-121,Pneumonia,0.2698915,0.0
+Mask-guided DenseNet-121,Pneumonia,0.29073423,0.0
+DenseNet-121,Pneumonia,0.48728794,0.0
+Mask-guided DenseNet-121,Pneumonia,0.71036106,1.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.17597842,0.0
+DenseNet-121,Pneumonia,,0.0
+Mask-guided DenseNet-121,Pneumonia,0.105625875,0.0
+DenseNet-121,Pneumonia,0.0027579619,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.28327596,1.0
+Mask-guided DenseNet-121,Pneumonia,0.26691294,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.043932576,0.0
+DenseNet-121,Pneumonia,,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.21452215,1.0
+Mask-guided DenseNet-121,Pneumonia,0.16458185,1.0
+DenseNet-121,Pneumonia,0.029546017,0.0
+Mask-guided DenseNet-121,Pneumonia,0.019296866,0.0
+DenseNet-121,Pneumonia,0.24525489,0.0
+Mask-guided DenseNet-121,Pneumonia,0.31417674,1.0
+DenseNet-121,Pneumonia,0.12023477,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.23083133,0.0
+Mask-guided DenseNet-121,Pneumonia,0.1689232,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.31146452,1.0
+Mask-guided DenseNet-121,Pneumonia,0.18870999,0.0
+DenseNet-121,Pneumonia,0.11079138,0.0
+Mask-guided DenseNet-121,Pneumonia,0.039453197,0.0
+DenseNet-121,Pneumonia,0.045222726,0.0
+Mask-guided DenseNet-121,Pneumonia,0.25621334,0.0
+DenseNet-121,Pneumonia,0.0012184621,0.0
+Mask-guided DenseNet-121,Pneumonia,0.20643006,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0024724342,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.3354355,0.0
+Mask-guided DenseNet-121,Pneumonia,0.36151645,0.0
+DenseNet-121,Pneumonia,0.013594859,0.0
+Mask-guided DenseNet-121,Pneumonia,0.30607376,1.0
+DenseNet-121,Pneumonia,,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.2259214,0.0
+Mask-guided DenseNet-121,Pneumonia,0.10161862,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,6.535159e-05,0.0
+DenseNet-121,Pneumonia,0.737051,1.0
+Mask-guided DenseNet-121,Pneumonia,0.66505367,1.0
+DenseNet-121,Pneumonia,0.004376726,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.25443527,0.0
+Mask-guided DenseNet-121,Pneumonia,0.17306453,0.0
+DenseNet-121,Pneumonia,0.035837773,0.0
+Mask-guided DenseNet-121,Pneumonia,0.3352302,0.0
+DenseNet-121,Pneumonia,0.2155575,0.0
+Mask-guided DenseNet-121,Pneumonia,0.123271614,0.0
+DenseNet-121,Pneumonia,,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.3689056,1.0
+Mask-guided DenseNet-121,Pneumonia,0.5048303,1.0
+DenseNet-121,Pneumonia,0.1762968,0.0
+Mask-guided DenseNet-121,Pneumonia,0.20819502,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.016638683,0.0
+DenseNet-121,Pneumonia,0.49374503,1.0
+Mask-guided DenseNet-121,Pneumonia,0.26413944,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.08831346,0.0
+DenseNet-121,Pneumonia,0.0002565827,0.0
+Mask-guided DenseNet-121,Pneumonia,,0.0
+DenseNet-121,Pneumonia,0.07369943,0.0
+Mask-guided DenseNet-121,Pneumonia,0.13562448,0.0
+DenseNet-121,Pneumonia,0.330557,0.0
+Mask-guided DenseNet-121,Pneumonia,0.1766625,0.0
+DenseNet-121,Pneumonia,0.3420404,1.0
+Mask-guided DenseNet-121,Pneumonia,0.2891743,1.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.015681522,0.0
+Mask-guided DenseNet-121,Pneumonia,0.478821,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.00034825772,0.0
+DenseNet-121,Pneumonia,0.45716652,1.0
+Mask-guided DenseNet-121,Pneumonia,0.3093858,0.0
+DenseNet-121,Pneumonia,0.28301224,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.27165568,1.0
+Mask-guided DenseNet-121,Pneumonia,0.47938418,1.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.36745432,0.0
+DenseNet-121,Pneumonia,0.34347597,1.0
+Mask-guided DenseNet-121,Pneumonia,0.19379869,0.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.049529564,0.0
+Mask-guided DenseNet-121,Pneumonia,0.09213938,0.0
+DenseNet-121,Pneumonia,0.4172526,0.0
+Mask-guided DenseNet-121,Pneumonia,0.4558806,1.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.6286051,1.0
+DenseNet-121,Pneumonia,0.0,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.005817173,0.0
+Mask-guided DenseNet-121,Pneumonia,0.0,0.0
+DenseNet-121,Pneumonia,0.64906085,1.0
+Mask-guided DenseNet-121,Pneumonia,0.6087358,1.0
+DenseNet-121,Pneumothorax,0.13178611,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.009327,0.0
+DenseNet-121,Pneumothorax,,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0038067412,0.0
+DenseNet-121,Pneumothorax,0.032626223,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.03271354,0.0
+DenseNet-121,Pneumothorax,0.00068461685,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0003308478,0.0
+DenseNet-121,Pneumothorax,0.049118113,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.06576905,0.0
+DenseNet-121,Pneumothorax,0.060356345,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.018209005,0.0
+DenseNet-121,Pneumothorax,0.5733296,1.0
+Mask-guided DenseNet-121,Pneumothorax,0.47588933,1.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0,0.0
+DenseNet-121,Pneumothorax,0.020911932,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.021655202,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,2.674977e-05,0.0
+DenseNet-121,Pneumothorax,0.16650645,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.1628481,0.0
+DenseNet-121,Pneumothorax,0.002161001,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.016401097,0.0
+DenseNet-121,Pneumothorax,0.14625904,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.13398798,0.0
+DenseNet-121,Pneumothorax,,0.0
+Mask-guided DenseNet-121,Pneumothorax,,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0,0.0
+DenseNet-121,Pneumothorax,0.008303211,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.018117724,0.0
+DenseNet-121,Pneumothorax,0.02985161,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.15082572,0.0
+DenseNet-121,Pneumothorax,0.09897231,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.11952059,0.0
+DenseNet-121,Pneumothorax,0.010868508,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.00029778344,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0,0.0
+DenseNet-121,Pneumothorax,0.095195405,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.028089505,0.0
+DenseNet-121,Pneumothorax,0.04610162,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.041780572,0.0
+DenseNet-121,Pneumothorax,0.062429234,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.04849242,0.0
+DenseNet-121,Pneumothorax,0.022388402,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.049287524,0.0
+DenseNet-121,Pneumothorax,0.0065663164,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.019892784,0.0
+DenseNet-121,Pneumothorax,0.07033407,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.077253684,0.0
+DenseNet-121,Pneumothorax,0.44849217,1.0
+Mask-guided DenseNet-121,Pneumothorax,0.45562202,1.0
+DenseNet-121,Pneumothorax,0.04028482,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.065243356,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0,0.0
+DenseNet-121,Pneumothorax,0.26272455,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.29089266,0.0
+DenseNet-121,Pneumothorax,0.14030202,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.285201,0.0
+DenseNet-121,Pneumothorax,0.4267969,1.0
+Mask-guided DenseNet-121,Pneumothorax,0.43951026,1.0
+DenseNet-121,Pneumothorax,0.007992984,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.012314658,0.0
+DenseNet-121,Pneumothorax,0.597895,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.471689,0.0
+DenseNet-121,Pneumothorax,0.17243038,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.39730352,1.0
+DenseNet-121,Pneumothorax,0.031488407,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.03445864,0.0
+DenseNet-121,Pneumothorax,0.053222872,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0580453,0.0
+DenseNet-121,Pneumothorax,0.110094674,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.20892023,0.0
+DenseNet-121,Pneumothorax,0.26173058,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.55447656,1.0
+DenseNet-121,Pneumothorax,,0.0
+Mask-guided DenseNet-121,Pneumothorax,,0.0
+DenseNet-121,Pneumothorax,0.03126242,0.0
+Mask-guided DenseNet-121,Pneumothorax,,0.0
+DenseNet-121,Pneumothorax,0.0003609835,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0019794398,0.0
+DenseNet-121,Pneumothorax,0.003059141,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0042607775,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.00034286565,0.0
+DenseNet-121,Pneumothorax,0.19792184,1.0
+Mask-guided DenseNet-121,Pneumothorax,0.05915594,0.0
+DenseNet-121,Pneumothorax,0.63735545,1.0
+Mask-guided DenseNet-121,Pneumothorax,0.6199737,1.0
+DenseNet-121,Pneumothorax,0.049459282,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.2534769,1.0
+DenseNet-121,Pneumothorax,0.07733532,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.02663806,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.05456585,0.0
+DenseNet-121,Pneumothorax,0.16876252,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.20803705,0.0
+DenseNet-121,Pneumothorax,0.087024674,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.20771788,1.0
+DenseNet-121,Pneumothorax,0.4499106,1.0
+Mask-guided DenseNet-121,Pneumothorax,0.41377875,1.0
+DenseNet-121,Pneumothorax,0.047466774,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.060982358,0.0
+DenseNet-121,Pneumothorax,0.17486313,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0360504,0.0
+DenseNet-121,Pneumothorax,0.041886467,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.047909107,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.04769409,0.0
+DenseNet-121,Pneumothorax,0.07522513,1.0
+Mask-guided DenseNet-121,Pneumothorax,0.08684347,0.0
+DenseNet-121,Pneumothorax,0.18289445,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.25431898,1.0
+DenseNet-121,Pneumothorax,,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.30967805,0.0
+DenseNet-121,Pneumothorax,0.03619172,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.006442458,0.0
+DenseNet-121,Pneumothorax,0.072034016,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.07989624,0.0
+DenseNet-121,Pneumothorax,0.00013202592,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.0,0.0
+DenseNet-121,Pneumothorax,0.15254566,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.14584152,0.0
+DenseNet-121,Pneumothorax,0.07790379,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.06995362,0.0
+DenseNet-121,Pneumothorax,0.15052846,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.15830912,0.0
+DenseNet-121,Pneumothorax,0.55873644,1.0
+Mask-guided DenseNet-121,Pneumothorax,0.48079252,1.0
+DenseNet-121,Pneumothorax,0.09362486,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.10839242,0.0
+DenseNet-121,Pneumothorax,0.052903496,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.022833334,0.0
+DenseNet-121,Pneumothorax,0.35652956,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.2634866,0.0
+DenseNet-121,Pneumothorax,0.00930851,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.011210959,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,,0.0
+DenseNet-121,Pneumothorax,0.41154602,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.25562978,1.0
+DenseNet-121,Pneumothorax,,0.0
+Mask-guided DenseNet-121,Pneumothorax,,0.0
+DenseNet-121,Pneumothorax,0.09605293,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.11880303,0.0
+DenseNet-121,Pneumothorax,0.22344144,1.0
+Mask-guided DenseNet-121,Pneumothorax,0.17284846,1.0
+DenseNet-121,Pneumothorax,0.103816,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.08792533,0.0
+DenseNet-121,Pneumothorax,0.5132761,1.0
+Mask-guided DenseNet-121,Pneumothorax,0.53914446,1.0
+DenseNet-121,Pneumothorax,0.14422838,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.27172107,1.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.7346677,1.0
+DenseNet-121,Pneumothorax,0.041434728,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.055513978,0.0
+DenseNet-121,Pneumothorax,0.15491688,0.0
+Mask-guided DenseNet-121,Pneumothorax,,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.09260326,0.0
+DenseNet-121,Pneumothorax,0.106587656,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.26764134,0.0
+DenseNet-121,Pneumothorax,,0.0
+Mask-guided DenseNet-121,Pneumothorax,,0.0
+DenseNet-121,Pneumothorax,0.10920471,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.09621629,0.0
+DenseNet-121,Pneumothorax,,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.26169544,0.0
+DenseNet-121,Pneumothorax,0.065867364,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.060444113,0.0
+DenseNet-121,Pneumothorax,0.06853762,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.08100986,0.0
+DenseNet-121,Pneumothorax,0.0,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.005476416,0.0
+DenseNet-121,Pneumothorax,0.36134946,1.0
+Mask-guided DenseNet-121,Pneumothorax,0.10392815,0.0
+DenseNet-121,Pneumothorax,0.009868087,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.06566486,0.0
+DenseNet-121,Pneumothorax,3.926787e-06,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.010497901,0.0
+DenseNet-121,Pneumothorax,0.20232072,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.17919327,0.0
+DenseNet-121,Pneumothorax,0.0012988356,0.0
+Mask-guided DenseNet-121,Pneumothorax,0.00048962864,0.0
+DenseNet-121,Atelectasis,0.100235716,0.0
+Mask-guided DenseNet-121,Atelectasis,0.09551771,0.0
+DenseNet-121,Atelectasis,0.04307214,0.0
+Mask-guided DenseNet-121,Atelectasis,0.041979205,0.0
+DenseNet-121,Atelectasis,0.1697422,1.0
+Mask-guided DenseNet-121,Atelectasis,0.10442892,0.0
+DenseNet-121,Atelectasis,0.036911506,0.0
+Mask-guided DenseNet-121,Atelectasis,0.039108537,0.0
+DenseNet-121,Atelectasis,0.16890843,1.0
+Mask-guided DenseNet-121,Atelectasis,0.15313226,1.0
+DenseNet-121,Atelectasis,0.050790865,0.0
+Mask-guided DenseNet-121,Atelectasis,0.053733673,0.0
+DenseNet-121,Atelectasis,0.012362383,0.0
+Mask-guided DenseNet-121,Atelectasis,0.016018655,0.0
+DenseNet-121,Atelectasis,0.13446018,0.0
+Mask-guided DenseNet-121,Atelectasis,0.13277884,0.0
+DenseNet-121,Atelectasis,0.31398028,1.0
+Mask-guided DenseNet-121,Atelectasis,0.27465764,1.0
+DenseNet-121,Atelectasis,0.106697224,0.0
+Mask-guided DenseNet-121,Atelectasis,0.09818643,0.0
+DenseNet-121,Atelectasis,0.0,0.0
+Mask-guided DenseNet-121,Atelectasis,0.013565816,0.0
+DenseNet-121,Atelectasis,1.7963339e-05,0.0
+Mask-guided DenseNet-121,Atelectasis,0.002782921,0.0
+DenseNet-121,Atelectasis,0.4364868,1.0
+Mask-guided DenseNet-121,Atelectasis,0.2505249,1.0
+DenseNet-121,Atelectasis,0.29807582,1.0
+Mask-guided DenseNet-121,Atelectasis,0.25574902,0.0
+DenseNet-121,Atelectasis,0.45298776,1.0
+Mask-guided DenseNet-121,Atelectasis,0.42992723,1.0
+DenseNet-121,Atelectasis,0.015709272,0.0
+Mask-guided DenseNet-121,Atelectasis,0.009884465,0.0
+DenseNet-121,Atelectasis,0.060939513,0.0
+Mask-guided DenseNet-121,Atelectasis,0.0985128,1.0
+DenseNet-121,Atelectasis,0.0061052316,0.0
+Mask-guided DenseNet-121,Atelectasis,0.092131734,0.0
+DenseNet-121,Atelectasis,0.024952156,0.0
+Mask-guided DenseNet-121,Atelectasis,0.025324514,0.0
