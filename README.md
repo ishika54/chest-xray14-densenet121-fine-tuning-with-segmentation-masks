@@ -12,8 +12,8 @@ This project trains two DenseNet-121 models on the NIH ChestX-ray14 dataset (14 
 Both are compared with classification metrics, a segmentation check, and Grad-CAM explanations. A live demo runs on Hugging Face Spaces.
 
 - **Live demo:** <https://huggingface.co/spaces/Ishika5406/chestxray-maskguided>
-- **Full write-up with every figure:** [REPORT.md](README.md)
-- **Code:** [`notebooks/densenet121-pspnet-improved.ipynb`](pipeline.ipynb) (runs end to end on a Kaggle GPU)
+- **Full write-up with every figure:** [README.md](README.md)
+- **Code:** [`pipeline.ipynb`](pipeline.ipynb) (runs end to end on a Kaggle GPU)
 
 > Research project only. Not a medical device and not for clinical use.
 
